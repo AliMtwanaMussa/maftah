@@ -1,0 +1,1139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Maftah Zanzibar Limited - Land Selling Services</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="" name="keywords">
+    <meta content="" name="description">
+
+    <!-- Favicon -->
+    <link href="img/logo.png" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600&family=Rubik:wght@500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+    
+   <style>
+        /* Land Selling Services Section */
+        .land-services {
+            padding: 80px 0;
+            background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
+        }
+        
+        .section-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        
+        .section-header h2 {
+            font-size: 2.8rem;
+            font-weight: 700;
+            color: #0b3f74;
+            margin-bottom: 15px;
+            position: relative;
+            display: inline-block;
+        }
+        
+        .section-header h2::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 4px;
+            background: linear-gradient(to right, #ff5722, #d15028);
+        }
+        
+        .section-header p {
+            color: #666;
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 30px auto 0;
+            line-height: 1.6;
+        }
+        
+        /* Main Content Layout */
+        .content-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+        
+        /* Left Side: Description */
+        .description-content {
+            padding: 30px;
+        }
+        
+        .description-content h3 {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #0a3e72;
+            margin-bottom: 25px;
+            position: relative;
+            padding-bottom: 15px;
+        }
+        
+        .description-content h3::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 60px;
+            height: 3px;
+            background: #ff5722;
+        }
+        
+        .description-content p {
+            color: #555;
+            line-height: 1.8;
+            margin-bottom: 25px;
+            font-size: 1.05rem;
+        }
+        
+        .service-features {
+            list-style: none;
+            padding: 0;
+            margin: 30px 0;
+        }
+        
+        .service-features li {
+            padding: 12px 0;
+            color: #444;
+            font-size: 1rem;
+            display: flex;
+            align-items: center;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .service-features li:last-child {
+            border-bottom: none;
+        }
+        
+        .service-features li i {
+            color: #ff5722;
+            margin-right: 12px;
+            font-size: 1.2rem;
+            min-width: 25px;
+            text-align: center;
+        }
+        
+        .service-benefits {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin-top: 40px;
+        }
+        
+        .benefit-item {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+            border-left: 4px solid #ff5722;
+            transition: transform 0.3s ease;
+        }
+        
+        .benefit-item:hover {
+            transform: translateY(-5px);
+            background: #fff5f2;
+        }
+        
+        .benefit-item i {
+            color: #ff5722;
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            display: block;
+        }
+        
+        .benefit-item h4 {
+            color: #2c3e50;
+            margin-bottom: 10px;
+            font-size: 1.1rem;
+        }
+        
+        .benefit-item p {
+            color: #666;
+            font-size: 0.9rem;
+            margin: 0;
+            line-height: 1.5;
+        }
+        
+        /* Right Side: Image Slider */
+        .slider-container {
+            position: relative;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+            height: 500px;
+        }
+        
+        .image-slider {
+            width: 100%;
+            height: 100%;
+            position: relative;
+        }
+        
+        .slider-images {
+            width: 100%;
+            height: 100%;
+            position: relative;
+        }
+        
+        .slider-image {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0;
+            transition: opacity 1s ease;
+        }
+        
+        .slider-image.active {
+            opacity: 1;
+        }
+        
+        /* Slider Navigation */
+        .slider-nav {
+            position: absolute;
+            top: 50%;
+            left: 0;
+            right: 0;
+            transform: translateY(-50%);
+            display: flex;
+            justify-content: space-between;
+            padding: 0 20px;
+            z-index: 10;
+        }
+        
+        .slider-btn {
+            background: rgba(255, 255, 255, 0.9);
+            border: none;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #ff5722;
+            font-size: 1.3rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .slider-btn:hover {
+            background: #df5931;
+            color: white;
+            transform: scale(1.1);
+        }
+        
+        /* Slider Dots */
+        .slider-dots {
+            position: absolute;
+            bottom: 25px;
+            left: 0;
+            right: 0;
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            z-index: 10;
+        }
+        
+        .slider-dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.6);
+            border: none;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .slider-dot.active {
+            background: #ff5722;
+            transform: scale(1.3);
+        }
+        
+        .slider-dot:hover {
+            background: #da542b;
+        }
+        
+        /* Image Overlay */
+        .image-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+            color: white;
+            padding: 30px;
+            transform: translateY(0);
+            transition: transform 0.5s ease;
+        }
+        
+        .image-overlay-content {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.5s ease 0.3s;
+        }
+        
+        .slider-image.active + .image-overlay .image-overlay-content {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        .image-title {
+            font-size: 1.4rem;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+        
+        .image-desc {
+            font-size: 1rem;
+            opacity: 0.9;
+            margin: 0;
+        }
+        
+        /* Language Switcher Styles */
+        .language-dropdown {
+            position: relative;
+            display: inline-block;
+            z-index: 99999 !important;
+        }
+        
+        .language-dropdown-toggle {
+            background: transparent;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            color: white;
+            padding: 5px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .language-dropdown-toggle:hover {
+            background: rgba(255, 255, 255, 0.1);
+        }
+        
+        .language-dropdown-menu {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            background: white;
+            min-width: 150px;
+            border-radius: 5px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+            z-index: 999999;
+            margin-top: 5px;
+        }
+        
+        .language-dropdown-menu.show {
+            display: block;
+        }
+        
+        .language-option {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 10px 15px;
+            cursor: pointer;
+            border-bottom: 1px solid #eee;
+            color: #333;
+        }
+        
+        .language-option:last-child {
+            border-bottom: none;
+        }
+        
+        .language-option:hover {
+            background: #f8f9fa;
+        }
+        
+        .language-option.active {
+            background: #f0f7ff;
+            color: #0d6efd;
+        }
+        
+        .flag-icon, .current-flag {
+            width: 20px;
+            height: 15px;
+            border-radius: 2px;
+            object-fit: cover;
+        }
+        
+        .current-language {
+            font-size: 14px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 1200px) {
+            .content-container {
+                gap: 40px;
+            }
+            
+            .slider-container {
+                height: 450px;
+            }
+        }
+        
+        @media (max-width: 992px) {
+            .content-container {
+                grid-template-columns: 1fr;
+                gap: 50px;
+            }
+            
+            .slider-container {
+                height: 400px;
+                order: -1;
+            }
+            
+            .section-header h2 {
+                font-size: 2.2rem;
+            }
+            
+            .description-content h3 {
+                font-size: 1.8rem;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .land-services {
+                padding: 60px 0;
+            }
+            
+            .section-header h2 {
+                font-size: 1.8rem;
+            }
+            
+            .section-header p {
+                font-size: 1rem;
+            }
+            
+            .slider-container {
+                height: 350px;
+            }
+            
+            .slider-btn {
+                width: 45px;
+                height: 45px;
+                font-size: 1.2rem;
+            }
+            
+            .service-benefits {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .slider-container {
+                height: 300px;
+            }
+            
+            .slider-btn {
+                width: 40px;
+                height: 40px;
+                font-size: 1.1rem;
+            }
+            
+            .description-content {
+                padding: 20px;
+            }
+        }
+
+        @media (max-width: 991px) {
+            .language-dropdown-menu {
+                position: fixed;
+                top: 70px;
+                right: 10px;
+                width: 160px;
+                border-radius: 8px;
+            }
+
+            .language-dropdown-toggle {
+                width: 100%;
+                justify-content: flex-start;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Spinner Start -->
+    <div id="spinner"
+        class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div class="spinner-border text-primary" role="status" style="width: 3rem; height: 3rem;"></div>
+    </div>
+    <!-- Spinner End -->
+
+    <!-- Topbar Start -->
+    <div class="container-fluid bg-dark px-0">
+        <div class="row g-0 d-none d-lg-flex">
+            <div class="col-lg-6 ps-5 text-start">
+                <div class="h-100 d-inline-flex align-items-center text-white">
+                    <!-- Language Switcher Dropdown -->
+                    <div class="language-dropdown me-3">
+                        <button class="language-dropdown-toggle" id="languageToggle">
+                            <img src="https://flagcdn.com/w40/gb.png" alt="English" class="current-flag" id="currentFlag">
+                            <span class="current-language" id="currentLanguage">Eng</span>
+                            <i class="fas fa-chevron-down ms-2" style="font-size: 12px;"></i>
+                        </button>
+                        <div class="language-dropdown-menu" id="languageDropdown">
+                            <div class="language-option active" data-lang="en">
+                                <img src="https://flagcdn.com/w40/gb.png" alt="English" class="flag-icon">
+                                <span>English</span>
+                            </div>
+                            <div class="language-option" data-lang="sw">
+                                <img src="https://flagcdn.com/w40/tz.png" alt="Swahili" class="flag-icon">
+                                <span>Kiswahili</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <a class="btn btn-link text-light" href=""><i class="fab fa-facebook-f"></i></a>
+                    <a class="btn btn-link text-light" href=""><i class="fab fa-twitter"></i></a>
+                    <a class="btn btn-link text-light" href=""><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="col-lg-6 text-end">
+                <div class="h-100 topbar-right d-inline-flex align-items-center text-white py-2 px-5" style="gap: 10px;">
+                    <span class="fs-5 fw-bold me-2"><i class="fa fa-phone-alt me-2"></i></span>
+                    <span class="fs-5 fw-bold">+255 713 639 380</span>
+                    <span>|</span>
+                    <span class="fs-5 fw-bold me-2"><i class="fa fa-map-marker-alt me-3"></i></span>
+                    <span class="fs-5 fw-bold" data-translate="kijangwani-posta">Kijangwani Posta</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Topbar End -->
+
+    <!-- Navbar Start -->
+    <nav class="navbar navbar-expand-lg bg-white navbar-light sticky-top py-0 pe-5">
+        <a href="index.html" class="navbar-brand ps-5 me-0">
+            <h1 class="text-white m-0">Maftah</h1>
+        </a>
+        <button type="button" class="navbar-toggler me-0" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarCollapse">
+            <a href="index.html" class="navbar-logo ps-5 me-0">
+                <img src="img/logo.png" alt="" style="width: 80px; height: 80px;">
+            </a>
+            <div class="navbar-nav ms-auto p-4 p-lg-0">
+
+                 <!-- Language Switcher Dropdown small -->
+                <div class="language-dropdown d-block d-lg-none ms-3">
+    <button class="language-dropdown-toggle" id="languageToggleMobile">
+        <img src="https://flagcdn.com/w40/gb.png" alt="English" class="current-flag" id="currentFlagMobile">
+        <span class="current-language" id="currentLanguageMobile">Eng</span>
+        <i class="fas fa-chevron-down ms-2" style="font-size: 12px;"></i>
+    </button>
+
+    <div class="language-dropdown-menu" id="languageDropdownMobile">
+        <div class="language-option active" data-lang="en">
+            <img src="https://flagcdn.com/w40/gb.png" class="flag-icon">
+            <span>English</span>
+        </div>
+        <div class="language-option" data-lang="sw">
+            <img src="https://flagcdn.com/w40/tz.png" class="flag-icon">
+            <span>Kiswahili</span>
+        </div>
+    </div>
+</div>
+                <a href="index.html" class="nav-item nav-link" data-translate="home">Home</a>
+                <a href="about.html" class="nav-item nav-link" data-translate="about">About</a>
+                <a href="service.html" class="nav-item nav-link active" data-translate="service">Services</a>
+                <div class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" data-translate="company">Company</a>
+                    <div class="dropdown-menu bg-light m-0">
+                        <a href="feature.html" class="dropdown-item" data-translate="feature">Features</a>
+                        <a href="team.html" class="dropdown-item" data-translate="team">Our Team</a>
+                    </div>
+                </div>
+                <a href="contact.html" class="nav-item nav-link" data-translate="contact">Contact</a>
+            </div>
+        </div>
+    </nav>
+    <!-- Navbar End -->
+
+    <!-- Page Header Start -->
+    <div class="container-fluid page-header py-5 mb-5 wow fadeIn" data-wow-delay="0.1s">
+        <div class="container py-5">
+            <h1 class="display-3 text-white animated slideInRight" data-translate="land-title">Land Selling Services</h1>
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb animated slideInRight mb-0">
+                    <li class="breadcrumb-item"><a href="index.html" data-translate="home">Home</a></li>
+                    <li class="breadcrumb-item"><a href="#" data-translate="pages">Company</a></li>
+                    <li class="breadcrumb-item active" aria-current="page" data-translate="land-services">Land Selling</li>
+                </ol>
+            </nav>
+        </div>
+    </div>
+    <!-- Page Header End -->
+
+    <!-- Land Selling Services Section Start -->
+    <section class="land-services">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-translate="premium-land-services">Premium Land Selling Services</h2>
+                <p data-translate="land-trusted-partner">Your trusted partner in real estate investment and land acquisition in Zanzibar</p>
+            </div>
+
+            <div class="content-container">
+                <!-- Left Side: Description -->
+                <div class="description-content">
+                    <h3 data-translate="comprehensive-solutions">Comprehensive Land Solutions</h3>
+                    <p data-translate="land-description-1">
+                        At Maftah Zanzibar Limited, we specialize in connecting investors and homebuyers with prime 
+                        land opportunities across Zanzibar. 
+                    </p>
+                    
+                    <p data-translate="land-description-2">
+                        Our team of experienced professionals provides end-to-end services from land identification, 
+                        legal verification, documentation, to successful transaction completion. We prioritize transparency, 
+                        security, and client satisfaction in every deal.
+                    </p>
+                    
+                    <ul class="service-features">
+                        <li><i class="fas fa-check-circle"></i> <span data-translate="land-feature-1">Prime location land identification</span></li>
+                        <li><i class="fas fa-check-circle"></i> <span data-translate="land-feature-2">Comprehensive legal verification</span></li>
+                        <li><i class="fas fa-check-circle"></i> <span data-translate="land-feature-3">Market analysis and valuation</span></li>
+                        <li><i class="fas fa-check-circle"></i> <span data-translate="land-feature-4">Secure transaction processing</span></li>
+                        <li><i class="fas fa-check-circle"></i> <span data-translate="land-feature-5">Title deed transfer assistance</span></li>
+                        <li><i class="fas fa-check-circle"></i> <span data-translate="land-feature-6">Post-sale support and guidance</span></li>
+                    </ul>
+                    
+                    <div class="service-benefits">
+                        <div class="benefit-item">
+                            <i class="fas fa-shield-alt"></i>
+                            <h4 data-translate="benefit-secure">Secure Transactions</h4>
+                            <p data-translate="benefit-secure-desc">Guaranteed legal security and transparent documentation</p>
+                        </div>
+                        
+                        <div class="benefit-item">
+                            <i class="fas fa-chart-line"></i>
+                            <h4 data-translate="benefit-expertise">Market Expertise</h4>
+                            <p data-translate="benefit-expertise-desc">In-depth knowledge of Zanzibar real estate market trends</p>
+                        </div>
+                        
+                        <div class="benefit-item">
+                            <i class="fas fa-handshake"></i>
+                            <h4 data-translate="benefit-partnerships">Trusted Partnerships</h4>
+                            <p data-translate="benefit-partnerships-desc">Strong relationships with local authorities and developers</p>
+                        </div>
+                        
+                        <div class="benefit-item">
+                            <i class="fas fa-headset"></i>
+                            <h4 data-translate="benefit-support">Dedicated Support</h4>
+                            <p data-translate="benefit-support-desc">Personalized guidance throughout the entire process</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Side: Image Slider -->
+                <div class="slider-container" id="sliderContainer">
+                    <div class="image-slider" id="imageSlider">
+                        <div class="slider-images">
+                            <!-- Slide 1 -->
+                            <img src="./img/land/land-1.jpg" alt="Beachfront Property" class="slider-image active">
+                            <div class="image-overlay">
+                                <div class="image-overlay-content">
+                                    <h3 class="image-title" data-translate="slide-title-1">Beachfront Properties</h3>
+                                    <p class="image-desc" data-translate="slide-desc-1">Premium beachfront land with stunning ocean views</p>
+                                </div>
+                            </div>
+                            
+                            <!-- Slide 2 -->
+                            <img src="./img/land/land-2.png" alt="Residential Land" class="slider-image">
+                            <div class="image-overlay">
+                                <div class="image-overlay-content">
+                                    <h3 class="image-title" data-translate="slide-title-2">Residential Plots</h3>
+                                    <p class="image-desc" data-translate="slide-desc-2">Prime residential land in developed neighborhoods</p>
+                                </div>
+                            </div>
+                            
+                            <!-- Slide 3 -->
+                            <img src="./img/land/land-3.jpg" alt="Commercial Land" class="slider-image">
+                            <div class="image-overlay">
+                                <div class="image-overlay-content">
+                                    <h3 class="image-title" data-translate="slide-title-3">Commercial Properties</h3>
+                                    <p class="image-desc" data-translate="slide-desc-3">Strategic commercial land for business development</p>
+                                </div>
+                            </div>
+                            
+                            <!-- Slide 4 -->
+                            <img src="./img/land/land-4.jpeg" alt="Agricultural Land" class="slider-image">
+                            <div class="image-overlay">
+                                <div class="image-overlay-content">
+                                    <h3 class="image-title" data-translate="slide-title-4">Agricultural Land</h3>
+                                    <p class="image-desc" data-translate="slide-desc-4">Fertile agricultural land for farming and investment</p>
+                                </div>
+                            </div>
+                            
+                            <!-- Slide 5 -->
+                            <img src="./img/land/land-5.jpg" alt="Investment Property" class="slider-image">
+                            <div class="image-overlay">
+                                <div class="image-overlay-content">
+                                    <h3 class="image-title" data-translate="slide-title-5">Investment Opportunities</h3>
+                                    <p class="image-desc" data-translate="slide-desc-5">High-potential land for real estate investment</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Navigation Buttons -->
+                        <div class="slider-nav">
+                            <button class="slider-btn prev-btn">
+                                <i class="fas fa-chevron-left"></i>
+                            </button>
+                            <button class="slider-btn next-btn">
+                                <i class="fas fa-chevron-right"></i>
+                            </button>
+                        </div>
+                        
+                        <!-- Slider Dots -->
+                        <div class="slider-dots" id="sliderDots">
+                            <!-- Dots will be generated by JavaScript -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Land Selling Services Section End -->
+
+    <!-- Footer Start -->
+    <div class="container-fluid bg-dark footer mt-5 py-5 wow fadeIn" data-wow-delay="0.1s">
+        <div class="container py-5">
+            <div class="row g-5">
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="text-white mb-4" data-translate="our-office">Our Office</h5>
+                    <p class="mb-2"><i class="fa fa-map-marker-alt me-3"></i><span data-translate="kijangwani-posta">Kijangwani Posta</span>, Zanzibar</p>
+                    <p class="mb-2"><i class="fa fa-phone-alt me-3"></i>+255 713 639 380</p>
+                    <p class="mb-2"><i class="fa fa-envelope me-3"></i>maftah@gmail.com</p>
+                    <div class="d-flex pt-3">
+                        <a class="btn btn-square btn-primary rounded-circle me-2" href=""><i
+                                class="fab fa-twitter"></i></a>
+                        <a class="btn btn-square btn-primary rounded-circle me-2" href=""><i
+                                class="fab fa-facebook-f"></i></a>
+                        <a class="btn btn-square btn-primary rounded-circle me-2" href=""><i
+                                class="fab fa-youtube"></i></a>
+                        <a class="btn btn-square btn-primary rounded-circle me-2" href=""><i
+                                class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="text-white mb-4" data-translate="quick-links">Quick Links</h5>
+                    <a class="btn btn-link" href="about.html" data-translate="about">About Us</a>
+                    <a class="btn btn-link" href="contact.html" data-translate="contact">Contact Us</a>
+                    <a class="btn btn-link" href="service.html" data-translate="service">Our Services</a>
+                    <a class="btn btn-link" href="" data-translate="terms-condition">Terms & Condition</a>
+                    <a class="btn btn-link" href="" data-translate="support">Support</a>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="text-white mb-4" data-translate="business-hours">Business Hours</h5>
+                    <p class="mb-1" data-translate="monday-friday">Monday - Friday</p>
+                    <h6 class="text-light">08:30 am - 03:00 pm</h6>
+                    <p class="mb-1" data-translate="saturday">Saturday</p>
+                    <h6 class="text-light">09:00 am - 12:00 pm</h6>
+                    <p class="mb-1" data-translate="sunday">Sunday</p>
+                    <h6 class="text-light" data-translate="closed">Closed</h6>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="text-white mb-4" data-translate="newsletter">Newsletter</h5>
+                    <p data-translate="dream-together">We complete your dream together.</p>
+                    <div class="position-relative w-100">
+                        <input class="form-control bg-transparent w-100 py-3 ps-4 pe-5" type="text"
+                            placeholder="Your email" data-translate="your-email">
+                        <button type="button"
+                            class="btn btn-primary py-2 position-absolute top-0 end-0 mt-2 me-2" data-translate="signup">SignUp</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Footer End -->
+
+    <!-- Copyright Start -->
+    <div class="container-fluid copyright bg-dark py-4">
+        <div class="container text-center">
+            <p class="mb-2">
+                <span data-translate="copyright">Copyright</span> &copy; 
+                <a class="fw-semi-bold" href="#"><span data-translate="company-name-footer">Maftah Zanzibar Limited</span></a>, 
+                <span data-translate="all-rights">All Right Reserved.</span>
+            </p>
+        </div>
+    </div>
+    <!-- Copyright End -->
+
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-lg btn-primary btn-lg-square rounded-circle back-to-top"><i
+            class="bi bi-arrow-up"></i></a>
+
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+    <script src="lib/counterup/counterup.min.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+    
+    <!-- Translation & Slider Script -->
+    <script>
+        // Translation dictionaries for Land Page
+        const translations = {
+            en: {
+                // Navigation
+                "home": "Home",
+                "about": "About",
+                "service": "Services",
+                "company": "Company",
+                "feature": "Features",
+                "team": "Our Team",
+                "contact": "Contact",
+                
+                // Page Header
+                "land-title": "Land Selling Services",
+                "pages": "Company",
+                "land-services": "Land Selling",
+                
+                // Land Section
+                "premium-land-services": "Premium Land Selling Services",
+                "land-trusted-partner": "Your trusted partner in real estate investment and land acquisition in Zanzibar",
+                "comprehensive-solutions": "Comprehensive Land Solutions",
+                "land-description-1": "At Maftah Zanzibar Limited, we specialize in connecting investors and homebuyers with prime land opportunities across Zanzibar.",
+                "land-description-2": "Our team of experienced professionals provides end-to-end services from land identification, legal verification, documentation, to successful transaction completion. We prioritize transparency, security, and client satisfaction in every deal.",
+                
+                // Features
+                "land-feature-1": "Prime location land identification",
+                "land-feature-2": "Comprehensive legal verification",
+                "land-feature-3": "Market analysis and valuation",
+                "land-feature-4": "Secure transaction processing",
+                "land-feature-5": "Title deed transfer assistance",
+                "land-feature-6": "Post-sale support and guidance",
+                
+                // Benefits
+                "benefit-secure": "Secure Transactions",
+                "benefit-secure-desc": "Guaranteed legal security and transparent documentation",
+                "benefit-expertise": "Market Expertise",
+                "benefit-expertise-desc": "In-depth knowledge of Zanzibar real estate market trends",
+                "benefit-partnerships": "Trusted Partnerships",
+                "benefit-partnerships-desc": "Strong relationships with local authorities and developers",
+                "benefit-support": "Dedicated Support",
+                "benefit-support-desc": "Personalized guidance throughout the entire process",
+                
+                // Slider Text
+                "slide-title-1": "Beachfront Properties",
+                "slide-desc-1": "Premium beachfront land with stunning ocean views",
+                "slide-title-2": "Residential Plots",
+                "slide-desc-2": "Prime residential land in developed neighborhoods",
+                "slide-title-3": "Commercial Properties",
+                "slide-desc-3": "Strategic commercial land for business development",
+                "slide-title-4": "Agricultural Land",
+                "slide-desc-4": "Fertile agricultural land for farming and investment",
+                "slide-title-5": "Investment Opportunities",
+                "slide-desc-5": "High-potential land for real estate investment",
+                
+                // Footer
+                "our-office": "Our Office",
+                "kijangwani-posta": "Kijangwani Posta",
+                "quick-links": "Quick Links",
+                "business-hours": "Business Hours",
+                "monday-friday": "Monday - Friday",
+                "saturday": "Saturday",
+                "sunday": "Sunday",
+                "closed": "Closed",
+                "newsletter": "Newsletter",
+                "dream-together": "We complete your dream together.",
+                "your-email": "Your email",
+                "signup": "SignUp",
+                "copyright": "Copyright",
+                "company-name-footer": "Maftah Zanzibar Limited",
+                "all-rights": "All Right Reserved.",
+                "terms-condition": "Terms & Condition",
+                "support": "Support"
+            },
+            sw: {
+                // Navigation
+                "home": "Nyumbani",
+                "about": "Kuhusu Sisi",
+                "service": "Huduma",
+                "company": "Kampuni",
+                "feature": "Vipengele",
+                "team": "Timu Yetu",
+                "contact": "Wasiliana",
+                
+                // Page Header
+                "land-title": "Huduma za Uuzaji wa Ardhi",
+                "pages": "Kampuni",
+                "land-services": "Uuzaji wa Ardhi",
+                
+                // Land Section
+                "premium-land-services": "Huduma Bora za Uuzaji wa Ardhi",
+                "land-trusted-partner": "Mshirika wako wa kuaminika katika uwekezaji wa mali isiyohamishika na ununuzi wa ardhi Zanzibar",
+                "comprehensive-solutions": "Ufumbuzi Kamili wa Ardhi",
+                "land-description-1": "Katika Maftah Zanzibar Limited, tunajihusisha na kuunganisha wawekezaji na wanunuzi wa nyumba na fursa bora za ardhi Zanzibar kote.",
+                "land-description-2": "Timu yetu ya wataalam wenye uzoefu hutoa huduma za mwanzo hadi mwisho kutoka utambuzi wa ardhi, uthibitishaji wa kisheria, nyaraka, hadi ukamilishaji wa shughuli. Tunapendelea uwazi, usalama, na kuridhika kwa wateja katika kila mkataba.",
+                
+                // Features
+                "land-feature-1": "Utambuzi wa ardhi katika eneo bora",
+                "land-feature-2": "Uthibitishaji kamili wa kisheria",
+                "land-feature-3": "Uchambuzi wa soko na ukadiriaji",
+                "land-feature-4": "Usindikaji wa shughuli salama",
+                "land-feature-5": "Usaidizi wa uhamisho wa hati miliki",
+                "land-feature-6": "Usaidizi wa baada ya uuzaji na mwongozo",
+                
+                // Benefits
+                "benefit-secure": "Shughuli Salama",
+                "benefit-secure-desc": "Hakikisho la usalama wa kisheria na nyaraka wazi",
+                "benefit-expertise": "Utaalam wa Soko",
+                "benefit-expertise-desc": "Ujuzi wa kina wa mwenendo wa soko la mali isiyohamishika Zanzibar",
+                "benefit-partnerships": "Ushirika Unaaminika",
+                "benefit-partnerships-desc": "Uhusiano imara na mamlaka za ndani na watengenezaji",
+                "benefit-support": "Usaidizi Maalum",
+                "benefit-support-desc": "Mwongozo wa kibinafsi katika mchakato mzima",
+                
+                // Slider Text
+                "slide-title-1": "Mali ya Ufukwe",
+                "slide-desc-1": "Ardhi bora ya ufukwe na maonyesho ya bahari ya kuvutia",
+                "slide-title-2": "Vipande vya Makazi",
+                "slide-desc-2": "Ardhi bora ya makazi katika vitongoji vilivyokuzwa",
+                "slide-title-3": "Mali ya Biashara",
+                "slide-desc-3": "Ardhi ya kimkakati ya biashara kwa maendeleo ya biashara",
+                "slide-title-4": "Ardhi ya Kilimo",
+                "slide-desc-4": "Ardhi yenye rutuba ya kilimo kwa ufugaji na uwekezaji",
+                "slide-title-5": "Fursa za Uwekezaji",
+                "slide-desc-5": "Ardhi yenye uwezo mkubwa kwa uwekezaji wa mali isiyohamishika",
+                
+                // Footer
+                "our-office": "Ofisi Yetu",
+                "kijangwani-posta": "Kijangwani Posta",
+                "quick-links": "Viungo vya Haraka",
+                "business-hours": "Saa za Biashara",
+                "monday-friday": "Jumatatu - Ijumaa",
+                "saturday": "Jumamosi",
+                "sunday": "Jumapili",
+                "closed": "Imefungwa",
+                "newsletter": "Barua pepe",
+                "dream-together": "Tunakamilisha ndoto yako pamoja.",
+                "your-email": "Barua pepe yako",
+                "signup": "Jisajili",
+                "copyright": "Haki miliki",
+                "company-name-footer": "Maftah Zanzibar Limited",
+                "all-rights": "Haki zote zimehifadhiwa.",
+                "terms-condition": "Sheria & Masharti",
+                "support": "Usaidizi"
+            }
+        };
+
+        document.addEventListener('DOMContentLoaded', function() {
+            // Language switcher functionality
+            const languageToggle = document.getElementById('languageToggle');
+            const languageDropdown = document.getElementById('languageDropdown');
+            const languageOptions = document.querySelectorAll('.language-option');
+            
+            let currentLang = localStorage.getItem('preferredLanguage') || 'en';
+            
+            // Function to translate the page
+            function translatePage(lang) {
+                const elements = document.querySelectorAll('[data-translate]');
+                elements.forEach(element => {
+                    const key = element.getAttribute('data-translate');
+                    if (translations[lang] && translations[lang][key]) {
+                        if (element.tagName === 'INPUT' || element.tagName === 'TEXTAREA') {
+                            element.placeholder = translations[lang][key];
+                        } else if (element.tagName === 'IMG') {
+                            element.alt = translations[lang][key];
+                        } else {
+                            element.textContent = translations[lang][key];
+                        }
+                    }
+                });
+                
+                // Update language switcher
+                if (lang === 'en') {
+                    document.getElementById('currentFlag').src = 'https://flagcdn.com/w40/gb.png';
+                    document.getElementById('currentLanguage').textContent = 'Eng';
+                } else {
+                    document.getElementById('currentFlag').src = 'https://flagcdn.com/w40/tz.png';
+                    document.getElementById('currentLanguage').textContent = 'Swa';
+                }
+                
+                // Update active option in dropdown
+                languageOptions.forEach(option => {
+                    option.classList.remove('active');
+                    if (option.getAttribute('data-lang') === lang) {
+                        option.classList.add('active');
+                    }
+                });
+                
+                // Save preference
+                localStorage.setItem('preferredLanguage', lang);
+                currentLang = lang;
+            }
+            
+            // Initialize translation
+            translatePage(currentLang);
+            
+            if (languageToggle) {
+                languageToggle.addEventListener('click', function(e) {
+                    e.stopPropagation();
+                    languageDropdown.classList.toggle('show');
+                });
+                
+                // Close dropdown when clicking outside
+                document.addEventListener('click', function(e) {
+                    if (!languageToggle.contains(e.target) && !languageDropdown.contains(e.target)) {
+                        languageDropdown.classList.remove('show');
+                    }
+                });
+                
+                // Handle language selection
+                languageOptions.forEach(option => {
+                    option.addEventListener('click', function() {
+                        const lang = this.getAttribute('data-lang');
+                        translatePage(lang);
+                        languageDropdown.classList.remove('show');
+                    });
+                });
+            }
+            
+            // Image Slider Functionality
+            const sliderImages = document.querySelectorAll('.slider-image');
+            const prevBtn = document.querySelector('.prev-btn');
+            const nextBtn = document.querySelector('.next-btn');
+            const sliderDots = document.getElementById('sliderDots');
+            
+            let currentSlide = 0;
+            let slideInterval;
+            const slideDuration = 5000; // 5 seconds per slide
+            
+            // Create dots
+            sliderImages.forEach((_, index) => {
+                const dot = document.createElement('button');
+                dot.className = `slider-dot ${index === 0 ? 'active' : ''}`;
+                dot.addEventListener('click', () => goToSlide(index));
+                sliderDots.appendChild(dot);
+            });
+            
+            const dots = document.querySelectorAll('.slider-dot');
+            
+            // Function to update slide
+            function updateSlide() {
+                // Remove active class from all images and dots
+                sliderImages.forEach(img => img.classList.remove('active'));
+                dots.forEach(dot => dot.classList.remove('active'));
+                
+                // Add active class to current slide
+                sliderImages[currentSlide].classList.add('active');
+                dots[currentSlide].classList.add('active');
+            }
+            
+            // Function to go to specific slide
+            function goToSlide(index) {
+                currentSlide = index;
+                updateSlide();
+                resetInterval();
+            }
+            
+            // Function to go to next slide
+            function nextSlide() {
+                currentSlide = (currentSlide + 1) % sliderImages.length;
+                updateSlide();
+            }
+            
+            // Function to go to previous slide
+            function prevSlide() {
+                currentSlide = (currentSlide - 1 + sliderImages.length) % sliderImages.length;
+                updateSlide();
+            }
+            
+            // Function to reset autoplay interval
+            function resetInterval() {
+                clearInterval(slideInterval);
+                slideInterval = setInterval(nextSlide, slideDuration);
+            }
+            
+            // Event listeners for navigation buttons
+            if (prevBtn) {
+                prevBtn.addEventListener('click', () => {
+                    prevSlide();
+                    resetInterval();
+                });
+            }
+            
+            if (nextBtn) {
+                nextBtn.addEventListener('click', () => {
+                    nextSlide();
+                    resetInterval();
+                });
+            }
+            
+            // Start autoplay
+            slideInterval = setInterval(nextSlide, slideDuration);
+            
+            // Pause autoplay on hover
+            const imageSlider = document.getElementById('imageSlider');
+            if (imageSlider) {
+                imageSlider.addEventListener('mouseenter', () => {
+                    clearInterval(slideInterval);
+                });
+                
+                imageSlider.addEventListener('mouseleave', () => {
+                    resetInterval();
+                });
+            }
+            
+            // Close dropdown when clicking outside
+            document.addEventListener('click', function() {
+                if (languageDropdown) {
+                    languageDropdown.classList.remove('show');
+                }
+            });
+        });
+    </script>
+
+    <script>
+        function setupLanguageDropdown(toggleId, menuId) {
+    const toggle = document.getElementById(toggleId);
+    const menu = document.getElementById(menuId);
+
+    if (toggle && menu) {
+        toggle.addEventListener("click", () => {
+            menu.classList.toggle("show");
+        });
+    }
+}
+
+setupLanguageDropdown("languageToggle", "languageDropdown"); // desktop
+setupLanguageDropdown("languageToggleMobile", "languageDropdownMobile"); // mobile
+
+    </script>
+</body>
+</html>

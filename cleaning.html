@@ -1,0 +1,843 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Maftah Zanzibar Limited - Services</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="" name="keywords">
+    <meta content="" name="description">
+
+    <!-- Favicon -->
+    <link href="img/logo.png" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600&family=Rubik:wght@500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+    
+   <link rel="stylesheet" href="css/cleaning.css">
+</head>
+
+<body>
+    <!-- Spinner Start -->
+    <div id="spinner"
+        class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div class="spinner-border text-primary" role="status" style="width: 3rem; height: 3rem;"></div>
+    </div>
+    <!-- Spinner End -->
+
+    <!-- Topbar Start -->
+    <div class="container-fluid bg-dark px-0">
+        <div class="row g-0 d-none d-lg-flex">
+            <div class="col-lg-6 ps-5 text-start">
+                <div class="h-100 d-inline-flex align-items-center text-white">
+                    <!-- Language Switcher Dropdown -->
+                    <div class="language-dropdown me-3">
+                        <button class="language-dropdown-toggle" id="languageToggle">
+                            <img src="https://flagcdn.com/w40/gb.png" alt="English" class="current-flag" id="currentFlag">
+                            <span class="current-language" id="currentLanguage">Eng</span>
+                            <i class="fas fa-chevron-down ms-2" style="font-size: 12px;"></i>
+                        </button>
+                        <div class="language-dropdown-menu" id="languageDropdown">
+                            <div class="language-option active" data-lang="en">
+                                <img src="https://flagcdn.com/w40/gb.png" alt="English" class="flag-icon">
+                                <span>English</span>
+                            </div>
+                            <div class="language-option" data-lang="sw">
+                                <img src="https://flagcdn.com/w40/tz.png" alt="Swahili" class="flag-icon">
+                                <span>Kiswahili</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <a class="btn btn-link text-light" href=""><i class="fab fa-facebook-f"></i></a>
+                    <a class="btn btn-link text-light" href=""><i class="fab fa-twitter"></i></a>
+                    <a class="btn btn-link text-light" href=""><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="col-lg-6 text-end">
+                <div class="h-100 topbar-right d-inline-flex align-items-center text-white py-2 px-5" style="gap: 10px;">
+                    <span class="fs-5 fw-bold me-2"><i class="fa fa-phone-alt me-2"></i></span>
+                    <span class="fs-5 fw-bold">+255 713 639 380</span>
+                    <span>|</span>
+                    <span class="fs-5 fw-bold me-2"><i class="fa fa-map-marker-alt me-3"></i></span>
+                    <span class="fs-5 fw-bold" data-i18n="kijangwani-posta">Kijangwani Posta</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Topbar End -->
+
+    <!-- Navbar Start -->
+    <nav class="navbar navbar-expand-lg bg-white navbar-light sticky-top py-0 pe-5">
+        <a href="index.html" class="navbar-brand ps-5 me-0">
+            <h1 class="text-white m-0">Maftah</h1>
+        </a>
+        <button type="button" class="navbar-toggler me-0" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarCollapse">
+            <a href="index.html" class="navbar-logo ps-5 me-0">
+                <img src="img/logo.png" alt="" style="width: 80px; height: 80px;">
+            </a>
+            <div class="navbar-nav ms-auto p-4 p-lg-0">
+
+                 <!-- Language Switcher Dropdown small -->
+                <div class="language-dropdown d-block d-lg-none ms-3">
+    <button class="language-dropdown-toggle" id="languageToggleMobile">
+        <img src="https://flagcdn.com/w40/gb.png" alt="English" class="current-flag" id="currentFlagMobile">
+        <span class="current-language" id="currentLanguageMobile">Eng</span>
+        <i class="fas fa-chevron-down ms-2" style="font-size: 12px;"></i>
+    </button>
+
+    <div class="language-dropdown-menu" id="languageDropdownMobile">
+        <div class="language-option active" data-lang="en">
+            <img src="https://flagcdn.com/w40/gb.png" class="flag-icon">
+            <span>English</span>
+        </div>
+        <div class="language-option" data-lang="sw">
+            <img src="https://flagcdn.com/w40/tz.png" class="flag-icon">
+            <span>Kiswahili</span>
+        </div>
+    </div>
+</div>
+                <a href="index.html" class="nav-item nav-link" data-i18n="home">Home</a>
+                <a href="about.html" class="nav-item nav-link" data-i18n="about">About</a>
+                <a href="service.html" class="nav-item nav-link active" data-i18n="service">Services</a>
+                <div class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" data-i18n="company">Company</a>
+                    <div class="dropdown-menu bg-light m-0">
+                        <a href="feature.html" class="dropdown-item" data-i18n="feature">Features</a>
+                        <a href="team.html" class="dropdown-item" data-i18n="team">Our Team</a>
+                    </div>
+                </div>
+                <a href="contact.html" class="nav-item nav-link" data-i18n="contact">Contact</a>
+            </div>
+        </div>
+    </nav>
+    <!-- Navbar End -->
+
+    <!-- Page Header Start -->
+    <div class="container-fluid page-header py-5 mb-5 wow fadeIn" data-wow-delay="0.1s">
+        <div class="container py-5">
+            <h1 class="display-3 text-white animated slideInRight" data-i18n="services-title">Cleaning Services</h1>
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb animated slideInRight mb-0">
+                    <li class="breadcrumb-item"><a href="index.html" data-i18n="home">Home</a></li>
+                    <li class="breadcrumb-item"><a href="service.html" data-i18n="services">Services</a></li>
+                    <li class="breadcrumb-item active" aria-current="page" data-i18n="cleaning-services">Cleaning Services</li>
+                </ol>
+            </nav>
+        </div>
+    </div>
+    <!-- Page Header End -->
+
+    <!-- Cleaning Services Section Start -->
+    <section class="cleaning-services">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-i18n="professional-cleaning">Professional Cleaning Services</h2>
+                <p data-i18n="comprehensive-solutions">Comprehensive cleaning solutions for residential, commercial, and industrial spaces in Zanzibar</p>
+            </div>
+
+            <div class="services-container">
+                <!-- Left Side: Accordion -->
+                <div class="accordion-container">
+                    <div class="accordion" id="servicesAccordion">
+                        <!-- Office Cleaning -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingOne">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse" 
+                                        data-bs-target="#collapseOne" data-service="office">
+                                    <i class="fas fa-building me-3"></i> <span data-i18n="office-commercial">Office & Commercial Cleaning</span>
+                                </button>
+                            </h2>
+                            <div id="collapseOne" class="accordion-collapse collapse show" 
+                                 data-bs-parent="#servicesAccordion">
+                                <div class="accordion-body">
+                                    <p class="service-description" data-i18n="office-description">
+                                        Maintain a professional and healthy work environment with our comprehensive office cleaning services. 
+                                        We ensure your workspace remains spotless and welcoming for employees and clients.
+                                    </p>
+                                    <ul class="service-features">
+                                        <li><i class="fas fa-check"></i> <span data-i18n="office-feature-1">Daily office cleaning and maintenance</span></li>
+                                        <li><i class="fas fa-check"></i> <span data-i18n="office-feature-2">Carpet and upholstery cleaning</span></li>
+                                        <li><i class="fas fa-check"></i> <span data-i18n="office-feature-3">Window and glass cleaning</span></li>
+                                        <li><i class="fas fa-check"></i> <span data-i18n="office-feature-4">Sanitization and disinfection</span></li>
+                                        <li><i class="fas fa-check"></i> <span data-i18n="office-feature-5">Restroom deep cleaning</span></li>
+                                        <li><i class="fas fa-check"></i> <span data-i18n="office-feature-6">Floor polishing and maintenance</span></li>
+                                    </ul>
+                                    <div class="service-meta">
+                                        <div class="meta-badge">
+                                            <i class="fas fa-shield-alt"></i> <span data-i18n="insured-services">Insured Services</span>
+                                        </div>
+                                        <div class="meta-badge">
+                                            <i class="fas fa-users"></i> <span data-i18n="trained-staff">Trained Staff</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Residential Cleaning -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingTwo">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" 
+                                        data-bs-target="#collapseTwo" data-service="residential">
+                                    <i class="fas fa-home me-3"></i> <span data-i18n="residential-home">Residential & Home Cleaning</span>
+                                </button>
+                            </h2>
+                            <div id="collapseTwo" class="accordion-collapse collapse" 
+                                 data-bs-parent="#servicesAccordion">
+                                <div class="accordion-body">
+                                    <p class="service-description" data-i18n="residential-description">
+                                        Enjoy a clean, healthy, and comfortable living space with our residential cleaning services. 
+                                        We provide thorough cleaning for homes, apartments, and villas across Zanzibar.
+                                    </p>
+                                    <ul class="service-features">
+                                        <li><i class="fas fa-check"></i> <span data-i18n="residential-feature-1">Regular house cleaning</span></li>
+                                        <li><i class="fas fa-check"></i> <span data-i18n="residential-feature-2">Deep cleaning services</span></li>
+                                        <li><i class="fas fa-check"></i> <span data-i18n="residential-feature-3">Kitchen and bathroom sanitization</span></li>
+                                        <li><i class="fas fa-check"></i> <span data-i18n="residential-feature-4">Furniture and appliance cleaning</span></li>
+                                        <li><i class="fas fa-check"></i> <span data-i18n="residential-feature-5">Laundry and ironing services</span></li>
+                                        <li><i class="fas fa-check"></i> <span data-i18n="residential-feature-6">Post-construction cleaning</span></li>
+                                    </ul>
+                                    <div class="service-meta">
+                                        <div class="meta-badge">
+                                            <i class="fas fa-calendar-check"></i> <span data-i18n="custom-plans">Custom Plans</span>
+                                        </div>
+                                        <div class="meta-badge">
+                                            <i class="fas fa-history"></i> <span data-i18n="scheduled-visits">Scheduled Visits</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Industrial Cleaning -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingThree">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" 
+                                        data-bs-target="#collapseThree" data-service="industrial">
+                                    <i class="fas fa-industry me-3"></i> <span data-i18n="industrial-specialized">Industrial & Specialized Cleaning</span>
+                                </button>
+                            </h2>
+                            <div id="collapseThree" class="accordion-collapse collapse" 
+                                 data-bs-parent="#servicesAccordion">
+                                <div class="accordion-body">
+                                    <p class="service-description" data-i18n="industrial-description">
+                                        Professional cleaning solutions for industrial facilities, warehouses, and specialized environments. 
+                                        We handle large-scale cleaning with industrial-grade equipment.
+                                    </p>
+                                    <ul class="service-features">
+                                        <li><i class="fas fa-check"></i> <span data-i18n="industrial-feature-1">Factory and warehouse cleaning</span></li>
+                                        <li><i class="fas fa-check"></i> <span data-i18n="industrial-feature-2">High-pressure washing</span></li>
+                                        <li><i class="fas fa-check"></i> <span data-i18n="industrial-feature-3">Industrial floor cleaning</span></li>
+                                        <li><i class="fas fa-check"></i> <span data-i18n="industrial-feature-4">Tank and vessel cleaning</span></li>
+                                        <li><i class="fas fa-check"></i> <span data-i18n="industrial-feature-5">Hazardous waste cleanup</span></li>
+                                        <li><i class="fas fa-check"></i> <span data-i18n="industrial-feature-6">Post-renovation cleaning</span></li>
+                                    </ul>
+                                    <div class="service-meta">
+                                        <div class="meta-badge">
+                                            <i class="fas fa-certificate"></i> <span data-i18n="certified-team">Certified Team</span>
+                                        </div>
+                                        <div class="meta-badge">
+                                            <i class="fas fa-tools"></i> <span data-i18n="specialized-tools">Specialized Tools</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Side: Simple Image Slider -->
+                <div class="slider-container" id="sliderContainer">
+                    <div class="image-slider" id="imageSlider">
+                        <div class="slider-images">
+                            <!-- Slide 1 -->
+                            <img src="./img/cleaning/clean-4.jpg" alt="Office Cleaning" class="slider-image active" 
+                                 data-title-en="Office Cleaning" data-title-sw="Usafishaji wa Ofisi"
+                                 data-desc-en="Professional office cleaning services for a productive work environment"
+                                 data-desc-sw="Huduma za usafishaji wa ofisi kwa mazingira ya kazi yenye tija">
+                            
+                            <!-- Slide 2 -->
+                            <img src="./img/cleaning/clean-5.jpg" alt="Residential Cleaning" class="slider-image" 
+                                 data-title-en="Home Cleaning" data-title-sw="Usafishaji wa Nyumba"
+                                 data-desc-en="Thorough residential cleaning for a healthy living space"
+                                 data-desc-sw="Usafishaji wa kina wa makazi kwa nafasi ya kuishi yenye afya">
+                            
+                            <!-- Slide 3 -->
+                            <img src="img/cleaning/clean-2.png" alt="Industrial Cleaning" class="slider-image" 
+                                 data-title-en="Industrial Cleaning" data-title-sw="Usafishaji wa Viwanda"
+                                 data-desc-en="Heavy-duty cleaning solutions for industrial facilities"
+                                 data-desc-sw="Suluhisho za usafishaji mzito kwa miundombinu ya viwanda">
+                            
+                          
+                            <!-- Slide 5 -->
+                            <img src="./img/cleaning/clean-5.jpg" alt="Disinfection Services" class="slider-image" 
+                                 data-title-en="Disinfection Services" data-title-sw="Huduma za Kuua Vimelea"
+                                 data-desc-en="Professional sanitization using hospital-grade solutions"
+                                 data-desc-sw="Usafi wa kitaaluma kwa kutumia suluhisho za kiwango cha hospitali">
+                        </div>
+                        
+                        <!-- Navigation Buttons -->
+                        <div class="slider-nav">
+                            <button class="slider-btn prev-btn">
+                                <i class="fas fa-chevron-left"></i>
+                            </button>
+                            <button class="slider-btn next-btn">
+                                <i class="fas fa-chevron-right"></i>
+                            </button>
+                        </div>
+                        
+                        <!-- Slider Dots -->
+                        <div class="slider-dots" id="sliderDots">
+                            <!-- Dots will be generated by JavaScript -->
+                        </div>
+                        
+                        <!-- Image Overlay -->
+                        <div class="image-overlay">
+                            <h3 class="image-title" id="imageTitle">Office Cleaning</h3>
+                            <p class="image-desc" id="imageDesc">Professional office cleaning services for a productive work environment</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Additional Services Cards -->
+                <div class="service-cards-container">
+                    <div class="service-card">
+                        <img src="img/cleaning/clean-6.jpg" alt="Carpet Cleaning">
+                        <div class="service-card-content">
+                            <h4 data-i18n="carpet-upholstery">Carpet & Upholstery</h4>
+                            <p data-i18n="carpet-description">Professional steam cleaning and stain removal for carpets, rugs, and furniture upholstery.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="service-card">
+                        <img src="./img/cleaning/clean-2.png" alt="Window Cleaning">
+                        <div class="service-card-content">
+                            <h4 data-i18n="window-cleaning">Window Cleaning</h4>
+                            <p data-i18n="window-description">Streak-free window cleaning for residential and commercial buildings of all sizes.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="service-card">
+                        <img src="./img/cleaning/clean-1.png" alt="Disinfection">
+                        <div class="service-card-content">
+                            <h4 data-i18n="disinfection-services">Disinfection Services</h4>
+                            <p data-i18n="disinfection-description">Professional sanitization and disinfection using hospital-grade cleaning solutions.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Call to Action -->
+                <div class="cta-section">
+                    <h3 data-i18n="ready-spotless">Ready for a Spotless Space?</h3>
+                    <p data-i18n="contact-today">Contact us today for a free consultation and customized cleaning solution tailored to your needs.</p>
+                    <button class="btn btn-cta" onclick="window.location.href='contact.html'">
+                        <i class="fas fa-phone-alt me-2"></i> <span data-i18n="get-free-quote">Get Free Quote</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Cleaning Services Section End -->
+
+    <!-- Footer Start -->
+    <div class="container-fluid bg-dark footer mt-5 py-5 wow fadeIn" data-wow-delay="0.1s">
+        <div class="container py-5">
+            <div class="row g-5">
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="text-white mb-4" data-i18n="our-office">Our Office</h5>
+                    <p class="mb-2"><i class="fa fa-map-marker-alt me-3"></i><span data-i18n="kijangwani-posta">Kijangwani Posta</span>, Zanzibar</p>
+                    <p class="mb-2"><i class="fa fa-phone-alt me-3"></i>+255 713 639 380</p>
+                    <p class="mb-2"><i class="fa fa-envelope me-3"></i>maftah@gmail.com</p>
+                    <div class="d-flex pt-3">
+                        <a class="btn btn-square btn-primary rounded-circle me-2" href=""><i
+                                class="fab fa-twitter"></i></a>
+                        <a class="btn btn-square btn-primary rounded-circle me-2" href=""><i
+                                class="fab fa-facebook-f"></i></a>
+                        <a class="btn btn-square btn-primary rounded-circle me-2" href=""><i
+                                class="fab fa-youtube"></i></a>
+                        <a class="btn btn-square btn-primary rounded-circle me-2" href=""><i
+                                class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="text-white mb-4" data-i18n="quick-links">Quick Links</h5>
+                    <a class="btn btn-link" href="about.html" data-i18n="about">About Us</a>
+                    <a class="btn btn-link" href="contact.html" data-i18n="contact">Contact Us</a>
+                    <a class="btn btn-link" href="service.html" data-i18n="service">Our Services</a>
+                    <a class="btn btn-link" href="#" data-i18n="terms-condition">Terms & Condition</a>
+                    <a class="btn btn-link" href="#" data-i18n="support">Support</a>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="text-white mb-4" data-i18n="business-hours">Business Hours</h5>
+                    <p class="mb-1" data-i18n="monday-friday">Monday - Friday</p>
+                    <h6 class="text-light">08:30 am - 03:00 pm</h6>
+                    <p class="mb-1" data-i18n="saturday">Saturday</p>
+                    <h6 class="text-light">09:00 am - 12:00 pm</h6>
+                    <p class="mb-1" data-i18n="sunday">Sunday</p>
+                    <h6 class="text-light" data-i18n="closed">Closed</h6>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="text-white mb-4" data-i18n="newsletter">Newsletter</h5>
+                    <p data-i18n="dream-together">We complete your dream together.</p>
+                    <div class="position-relative w-100">
+                        <input class="form-control bg-transparent w-100 py-3 ps-4 pe-5" type="text"
+                            placeholder="Your email" data-i18n="your-email">
+                        <button type="button"
+                            class="btn btn-primary py-2 position-absolute top-0 end-0 mt-2 me-2" data-i18n="signup">SignUp</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Footer End -->
+
+    <!-- Copyright Start -->
+    <div class="container-fluid copyright bg-dark py-4">
+        <div class="container text-center">
+            <p class="mb-2">
+                <span data-i18n="copyright">Copyright</span> &copy; 
+                <a class="fw-semi-bold" href="#"><span data-i18n="company-name-footer">Maftah Zanzibar Limited</span></a>, 
+                <span data-i18n="all-rights">All Right Reserved.</span>
+            </p>
+        </div>
+    </div>
+    <!-- Copyright End -->
+
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-lg btn-primary btn-lg-square rounded-circle back-to-top"><i
+            class="bi bi-arrow-up"></i></a>
+
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+    <script src="lib/counterup/counterup.min.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+
+    <script src="./js/cleaning.js"></script>
+    
+    <!-- Translation System -->
+    <script>
+        // Translation data
+        const translations = {
+            en: {
+                // Navigation & Header
+                "home": "Home",
+                "about": "About",
+                "service": "Services",
+                "company": "Company",
+                "feature": "Features",
+                "team": "Our Team",
+                "contact": "Contact",
+                "services-title": "Cleaning Services",
+                "services": "Services",
+                "cleaning-services": "Cleaning Services",
+                
+                // Page content
+                "professional-cleaning": "Professional Cleaning Services",
+                "comprehensive-solutions": "Comprehensive cleaning solutions for residential, commercial, and industrial spaces in Zanzibar",
+                "office-commercial": "Office & Commercial Cleaning",
+                "office-description": "Maintain a professional and healthy work environment with our comprehensive office cleaning services. We ensure your workspace remains spotless and welcoming for employees and clients.",
+                "office-feature-1": "Daily office cleaning and maintenance",
+                "office-feature-2": "Carpet and upholstery cleaning",
+                "office-feature-3": "Window and glass cleaning",
+                "office-feature-4": "Sanitization and disinfection",
+                "office-feature-5": "Restroom deep cleaning",
+                "office-feature-6": "Floor polishing and maintenance",
+                "insured-services": "Insured Services",
+                "trained-staff": "Trained Staff",
+                
+                "residential-home": "Residential & Home Cleaning",
+                "residential-description": "Enjoy a clean, healthy, and comfortable living space with our residential cleaning services. We provide thorough cleaning for homes, apartments, and villas across Zanzibar.",
+                "residential-feature-1": "Regular house cleaning",
+                "residential-feature-2": "Deep cleaning services",
+                "residential-feature-3": "Kitchen and bathroom sanitization",
+                "residential-feature-4": "Furniture and appliance cleaning",
+                "residential-feature-5": "Laundry and ironing services",
+                "residential-feature-6": "Post-construction cleaning",
+                "custom-plans": "Custom Plans",
+                "scheduled-visits": "Scheduled Visits",
+                
+                "industrial-specialized": "Industrial & Specialized Cleaning",
+                "industrial-description": "Professional cleaning solutions for industrial facilities, warehouses, and specialized environments. We handle large-scale cleaning with industrial-grade equipment.",
+                "industrial-feature-1": "Factory and warehouse cleaning",
+                "industrial-feature-2": "High-pressure washing",
+                "industrial-feature-3": "Industrial floor cleaning",
+                "industrial-feature-4": "Tank and vessel cleaning",
+                "industrial-feature-5": "Hazardous waste cleanup",
+                "industrial-feature-6": "Post-renovation cleaning",
+                "certified-team": "Certified Team",
+                "specialized-tools": "Specialized Tools",
+                
+                // Service cards
+                "carpet-upholstery": "Carpet & Upholstery",
+                "carpet-description": "Professional steam cleaning and stain removal for carpets, rugs, and furniture upholstery.",
+                "window-cleaning": "Window Cleaning",
+                "window-description": "Streak-free window cleaning for residential and commercial buildings of all sizes.",
+                "disinfection-services": "Disinfection Services",
+                "disinfection-description": "Professional sanitization and disinfection using hospital-grade cleaning solutions.",
+                
+                // Call to action
+                "ready-spotless": "Ready for a Spotless Space?",
+                "contact-today": "Contact us today for a free consultation and customized cleaning solution tailored to your needs.",
+                "get-free-quote": "Get Free Quote",
+                
+                // Footer
+                "our-office": "Our Office",
+                "kijangwani-posta": "Kijangwani Posta",
+                "quick-links": "Quick Links",
+                "business-hours": "Business Hours",
+                "monday-friday": "Monday - Friday",
+                "saturday": "Saturday",
+                "sunday": "Sunday",
+                "closed": "Closed",
+                "newsletter": "Newsletter",
+                "dream-together": "We complete your dream together.",
+                "your-email": "Your email",
+                "signup": "SignUp",
+                "copyright": "Copyright",
+                "company-name-footer": "Maftah Zanzibar Limited",
+                "all-rights": "All Right Reserved."
+            },
+            
+            sw: {
+                // Navigation & Header
+                "home": "Nyumbani",
+                "about": "Kuhusu",
+                "service": "Huduma",
+                "company": "Kampuni",
+                "feature": "Vipengele",
+                "team": "Timu Yetu",
+                "contact": "Wasiliana",
+                "services-title": "Huduma za Usafishaji",
+                "services": "Huduma",
+                "cleaning-services": "Huduma za Usafishaji",
+                
+                // Page content
+                "professional-cleaning": "Huduma za Usafishaji Kitaaluma",
+                "comprehensive-solutions": "Suluhisho kamili za usafishaji kwa nafasi za makazi, biashara, na viwanda Zanzibar",
+                "office-commercial": "Usafishaji wa Ofisi na Biashara",
+                "office-description": "Dumisha mazingira ya kazi ya kitaaluma na yenye afya na huduma zetu za usafishaji wa ofisi. Tuhakikisha eneo lako la kazi linabaki safi na lenye kukaribisha kwa wafanyakazi na wateja.",
+                "office-feature-1": "Usafishaji wa ofisi na matengenezo ya kila siku",
+                "office-feature-2": "Usafishaji wa mazulia na stoffa",
+                "office-feature-3": "Usafishaji wa madirisha na kioo",
+                "office-feature-4": "Kuuwa vimelea na usafi",
+                "office-feature-5": "Usafishaji wa kina wa vyoo",
+                "office-feature-6": "Kupiga mkaa na matengenezo ya sakafu",
+                "insured-services": "Huduma zilizo na Bima",
+                "trained-staff": "Wafanyakazi Waliofunzwa",
+                
+                "residential-home": "Usafishaji wa Makazi na Nyumba",
+                "residential-description": "Furahia nafasi safi, yenye afya, na ya starehe ya kuishi na huduma zetu za usafishaji wa makazi. Tunatoa usafishaji wa kina kwa nyumba, vyumba, na vilabu Zanzibar.",
+                "residential-feature-1": "Usafishaji wa kawaida wa nyumba",
+                "residential-feature-2": "Huduma za usafishaji wa kina",
+                "residential-feature-3": "Kuuwa vimelea jikoni na bafuni",
+                "residential-feature-4": "Usafishaji wa fanicha na vifaa",
+                "residential-feature-5": "Huduma za kufulia na kupiga pasi",
+                "residential-feature-6": "Usafishaji baada ya ujenzi",
+                "custom-plans": "Mipango Maalum",
+                "scheduled-visits": "Ziara Zilizopangwa",
+                
+                "industrial-specialized": "Usafishaji wa Viwanda na Maalum",
+                "industrial-description": "Suluhisho za usafishaji wa kitaaluma kwa miundombinu ya viwanda, ghala, na mazingira maalum. Tunashughulikia usafishaji wa kiwango kikubwa na vifaa vya kiwango cha viwanda.",
+                "industrial-feature-1": "Usafishaji wa kiwanda na ghala",
+                "industrial-feature-2": "Kufua kwa shinikizo kubwa",
+                "industrial-feature-3": "Usafishaji wa sakafu za viwanda",
+                "industrial-feature-4": "Usafishaji wa mizinga na vyombo",
+                "industrial-feature-5": "Usafishaji wa taka hatarishi",
+                "industrial-feature-6": "Usafishaji baada ya ukarabati",
+                "certified-team": "Timu Iliyothibitishwa",
+                "specialized-tools": "Vifaa Maalum",
+                
+                // Service cards
+                "carpet-upholstery": "Mazulia na Stoffa",
+                "carpet-description": "Usafishaji wa mvuke wa kitaaluma na kuondoa alama kwa mazulia, mkeka, na stoffa ya fanicha.",
+                "window-cleaning": "Usafishaji wa Madirisha",
+                "window-description": "Usafishaji wa madirisha bila mstari kwa majengo ya makazi na ya biashara ya saizi zote.",
+                "disinfection-services": "Huduma za Kuua Vimelea",
+                "disinfection-description": "Usafi wa kitaaluma na kuua vimelea kwa kutumia suluhisho za usafishaji za kiwango cha hospitali.",
+                
+                // Call to action
+                "ready-spotless": "Tayari kwa Nafasi Safi Kabisa?",
+                "contact-today": "Wasiliana nasi leo kwa ushauri wa bure na suluhisho maalum la usafishaji lililoboreshwa kwa mahitaji yako.",
+                "get-free-quote": "Pata Bei ya Bure",
+                
+                // Footer
+                "our-office": "Ofisi Yetu",
+                "kijangwani-posta": "Kijangwani Posta",
+                "quick-links": "Viungo Vya Haraka",
+                "business-hours": "Masaa ya Biashara",
+                "monday-friday": "Jumatatu - Ijumaa",
+                "saturday": "Jumamosi",
+                "sunday": "Jumapili",
+                "closed": "Imefungwa",
+                "newsletter": "Barua pepe ya habari",
+                "dream-together": "Tunakamilisha ndoto yako pamoja.",
+                "your-email": "Barua pepe yako",
+                "signup": "Jisajili",
+                "copyright": "Hakimiliki",
+                "company-name-footer": "Maftah Zanzibar Limited",
+                "all-rights": "Haki zote zimehifadhiwa."
+            }
+        };
+
+        // Current language
+        let currentLang = 'en';
+
+        // Function to update image slider text based on language
+        function updateSliderText() {
+            const activeImage = document.querySelector('.slider-image.active');
+            if (activeImage) {
+                const titleElement = document.getElementById('imageTitle');
+                const descElement = document.getElementById('imageDesc');
+                
+                if (currentLang === 'en') {
+                    titleElement.textContent = activeImage.getAttribute('data-title-en');
+                    descElement.textContent = activeImage.getAttribute('data-desc-en');
+                } else {
+                    titleElement.textContent = activeImage.getAttribute('data-title-sw');
+                    descElement.textContent = activeImage.getAttribute('data-desc-sw');
+                }
+            }
+        }
+
+        // Function to translate page
+        function translatePage(lang) {
+            currentLang = lang;
+            
+            // Update all elements with data-i18n attribute
+            document.querySelectorAll('[data-i18n]').forEach(element => {
+                const key = element.getAttribute('data-i18n');
+                if (translations[lang] && translations[lang][key]) {
+                    if (element.tagName === 'INPUT' && element.hasAttribute('placeholder')) {
+                        element.setAttribute('placeholder', translations[lang][key]);
+                    } else {
+                        element.textContent = translations[lang][key];
+                    }
+                }
+            });
+            
+            // Update image slider text
+            updateSliderText();
+            
+            // Update HTML lang attribute
+            document.documentElement.lang = lang;
+            
+            // Save language preference
+            localStorage.setItem('preferredLanguage', lang);
+        }
+
+        // Function to initialize translation
+        function initializeTranslation() {
+            // Check for saved language preference
+            const savedLang = localStorage.getItem('preferredLanguage');
+            if (savedLang && (savedLang === 'en' || savedLang === 'sw')) {
+                currentLang = savedLang;
+            }
+            
+            // Translate page to current language
+            translatePage(currentLang);
+            
+            // Update language switcher UI
+            updateLanguageSwitcherUI();
+        }
+
+        // Function to update language switcher UI
+        function updateLanguageSwitcherUI() {
+            const currentFlag = document.getElementById('currentFlag');
+            const currentLanguage = document.getElementById('currentLanguage');
+            
+            if (currentLang === 'en') {
+                currentFlag.src = "https://flagcdn.com/w40/gb.png";
+                currentLanguage.textContent = "Eng";
+            } else {
+                currentFlag.src = "https://flagcdn.com/w40/tz.png";
+                currentLanguage.textContent = "Swa";
+            }
+            
+            // Update active class in dropdown
+            document.querySelectorAll('.language-option').forEach(option => {
+                option.classList.remove('active');
+                if (option.getAttribute('data-lang') === currentLang) {
+                    option.classList.add('active');
+                }
+            });
+        }
+
+        // Initialize when DOM is loaded
+        document.addEventListener('DOMContentLoaded', function() {
+            // Initialize translation
+            initializeTranslation();
+            
+            // Language switcher event listeners
+            const languageToggle = document.getElementById('languageToggle');
+            const languageDropdown = document.getElementById('languageDropdown');
+            const languageOptions = document.querySelectorAll('.language-option');
+            
+            if (languageToggle) {
+                languageToggle.addEventListener('click', function(e) {
+                    e.stopPropagation();
+                    languageDropdown.classList.toggle('show');
+                });
+            }
+            
+            if (languageOptions.length > 0) {
+                languageOptions.forEach(option => {
+                    option.addEventListener('click', function() {
+                        const lang = this.getAttribute('data-lang');
+                        translatePage(lang);
+                        updateLanguageSwitcherUI();
+                        languageDropdown.classList.remove('show');
+                    });
+                });
+            }
+            
+            // Close dropdown when clicking outside
+            document.addEventListener('click', function() {
+                if (languageDropdown) {
+                    languageDropdown.classList.remove('show');
+                }
+            });
+        });
+    </script>
+    
+    <!-- Custom Script for Image Slider -->
+    <script src="./js/cleaning.js"></script>
+    <script>
+        // Update cleaning.js to work with translations
+        document.addEventListener('DOMContentLoaded', function() {
+            // Your existing slider code...
+            const sliderImages = document.querySelectorAll('.slider-image');
+            const prevBtn = document.querySelector('.prev-btn');
+            const nextBtn = document.querySelector('.next-btn');
+            const sliderDots = document.getElementById('sliderDots');
+            const imageTitle = document.getElementById('imageTitle');
+            const imageDesc = document.getElementById('imageDesc');
+            
+            let currentSlide = 0;
+            let slideInterval;
+            const slideDuration = 4000;
+            
+            // Create dots
+            sliderImages.forEach((_, index) => {
+                const dot = document.createElement('button');
+                dot.className = `slider-dot ${index === 0 ? 'active' : ''}`;
+                dot.addEventListener('click', () => goToSlide(index));
+                sliderDots.appendChild(dot);
+            });
+            
+            const dots = document.querySelectorAll('.slider-dot');
+            
+            // Modified updateSlide function to use translation
+            function updateSlide() {
+                sliderImages.forEach(img => img.classList.remove('active'));
+                dots.forEach(dot => dot.classList.remove('active'));
+                
+                sliderImages[currentSlide].classList.add('active');
+                dots[currentSlide].classList.add('active');
+                
+                // Use translation-ready attributes
+                const currentImage = sliderImages[currentSlide];
+                if (currentLang === 'en') {
+                    imageTitle.textContent = currentImage.getAttribute('data-title-en');
+                    imageDesc.textContent = currentImage.getAttribute('data-desc-en');
+                } else {
+                    imageTitle.textContent = currentImage.getAttribute('data-title-sw');
+                    imageDesc.textContent = currentImage.getAttribute('data-desc-sw');
+                }
+            }
+            
+            // Other slider functions remain the same...
+            function goToSlide(index) {
+                currentSlide = index;
+                updateSlide();
+                resetInterval();
+            }
+            
+            function nextSlide() {
+                currentSlide = (currentSlide + 1) % sliderImages.length;
+                updateSlide();
+            }
+            
+            function prevSlide() {
+                currentSlide = (currentSlide - 1 + sliderImages.length) % sliderImages.length;
+                updateSlide();
+            }
+            
+            function resetInterval() {
+                clearInterval(slideInterval);
+                slideInterval = setInterval(nextSlide, slideDuration);
+            }
+            
+            // Event listeners
+            prevBtn.addEventListener('click', () => {
+                prevSlide();
+                resetInterval();
+            });
+            
+            nextBtn.addEventListener('click', () => {
+                nextSlide();
+                resetInterval();
+            });
+            
+            // Start autoplay
+            slideInterval = setInterval(nextSlide, slideDuration);
+            
+            // Pause autoplay on hover
+            const imageSlider = document.getElementById('imageSlider');
+            imageSlider.addEventListener('mouseenter', () => {
+                clearInterval(slideInterval);
+            });
+            
+            imageSlider.addEventListener('mouseleave', () => {
+                resetInterval();
+            });
+        });
+    </script>
+
+    <script>
+        function setupLanguageDropdown(toggleId, menuId) {
+    const toggle = document.getElementById(toggleId);
+    const menu = document.getElementById(menuId);
+
+    if (toggle && menu) {
+        toggle.addEventListener("click", () => {
+            menu.classList.toggle("show");
+        });
+    }
+}
+
+setupLanguageDropdown("languageToggle", "languageDropdown"); // desktop
+setupLanguageDropdown("languageToggleMobile", "languageDropdownMobile"); // mobile
+
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Maftah Zanzibar Limited-Contact</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="" name="keywords">
+    <meta content="" name="description">
+
+    <!-- Favicon -->
+    <link href="img/logo.png" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600&family=Rubik:wght@500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+    
+    <style>
+        /* Custom styles for language switcher */
+        .language-dropdown {
+            position: relative;
+            display: inline-block;
+        }
+        
+        .language-dropdown-toggle {
+            background: transparent;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            color: white;
+            padding: 5px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .language-dropdown-toggle:hover {
+            background: rgba(255, 255, 255, 0.1);
+        }
+        
+        .language-dropdown-menu {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            background: white;
+            min-width: 150px;
+            border-radius: 5px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+            z-index: 99999;
+            margin-top: 5px;
+        }
+        
+        .language-dropdown-menu.show {
+            display: block;
+        }
+        
+        .language-option {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 10px 15px;
+            cursor: pointer;
+            border-bottom: 1px solid #eee;
+            color: #333;
+        }
+        
+        .language-option:last-child {
+            border-bottom: none;
+        }
+        
+        .language-option:hover {
+            background: #f8f9fa;
+        }
+        
+        .language-option.active {
+            background: #f0f7ff;
+            color: #0d6efd;
+        }
+        
+        .flag-icon {
+            width: 20px;
+            height: 15px;
+            border-radius: 2px;
+            object-fit: cover;
+        }
+        
+        .current-flag {
+            width: 20px;
+            height: 15px;
+            border-radius: 2px;
+            object-fit: cover;
+        }
+        
+        .current-language {
+            font-size: 14px;
+        }
+
+        /* Ensure dropdown is always visible */
+        .language-dropdown {
+            position: relative;
+            z-index: 99999 !important;
+        }
+
+        /* Dropdown menu visible over all navbar items */
+        .language-dropdown-menu {
+            position: absolute;
+            z-index: 999999 !important;
+        }
+
+        /* FIX FOR MOBILE */
+        @media (max-width: 991px) {
+            .language-dropdown-menu {
+                position: fixed;
+                top: 70px;  /* chini ya navbar */
+                right: 10px;
+                width: 160px;
+                border-radius: 8px;
+            }
+
+            .language-dropdown-toggle {
+                width: 100%;
+                justify-content: flex-start;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Spinner Start -->
+    <div id="spinner"
+        class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div class="spinner-border text-primary" role="status" style="width: 3rem; height: 3rem;"></div>
+    </div>
+    <!-- Spinner End -->
+
+
+    <!-- Topbar Start -->
+    <div class="container-fluid bg-dark px-0">
+        <div class="row g-0 d-none d-lg-flex">
+            <div class="col-lg-6 ps-5 text-start">
+                <div class="h-100 d-inline-flex align-items-center text-white">
+                    <!-- Language Switcher Dropdown -->
+                    <div class="language-dropdown me-3">
+                        <button class="language-dropdown-toggle" id="languageToggle">
+                            <img src="https://flagcdn.com/w40/gb.png" alt="English" class="current-flag" id="currentFlag">
+                            <span class="current-language" id="currentLanguage">Eng</span>
+                            <i class="fas fa-chevron-down ms-2" style="font-size: 12px;"></i>
+                        </button>
+                        <div class="language-dropdown-menu" id="languageDropdown">
+                            <div class="language-option active" data-lang="en">
+                                <img src="https://flagcdn.com/w40/gb.png" alt="English" class="flag-icon">
+                                <span>English</span>
+                            </div>
+                            <div class="language-option" data-lang="sw">
+                                <img src="https://flagcdn.com/w40/tz.png" alt="Swahili" class="flag-icon">
+                                <span>Kiswahili</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <a class="btn btn-link text-light" href=""><i class="fab fa-facebook-f"></i></a>
+                    <a class="btn btn-link text-light" href=""><i class="fab fa-twitter"></i></a>
+                    <a class="btn btn-link text-light" href=""><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="col-lg-6 text-end">
+                <div class="h-100 topbar-right d-inline-flex align-items-center text-white py-2 px-5" style="gap: 10px;">
+                    <span class="fs-5 fw-bold me-2"><i class="fa fa-phone-alt me-2"></i></span>
+                    <span class="fs-5 fw-bold">+255 713 639 380</span>
+                    <span>|</span>
+                    <span class="fs-5 fw-bold me-2"><i class="fa fa-map-marker-alt me-3"></i></span>
+                    <span class="fs-5 fw-bold" data-translate="kijangwani-posta">Kijangwani Posta</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Topbar End -->
+
+    <!-- Navbar Start -->
+    <nav class="navbar navbar-expand-lg bg-white navbar-light sticky-top py-0 pe-5">
+        <a href="index.html" class="navbar-brand ps-5 me-0">
+            <h1 class="text-white m-0">Maftah</h1>
+        </a>
+        <button type="button" class="navbar-toggler me-0" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarCollapse">
+            <a href="index.html" class="navbar-logo ps-5 me-0">
+                <img src="img/logo.png" alt="" style="width: 80px; height: 80px;">
+            </a>
+            <div class="navbar-nav ms-auto p-4 p-lg-0">
+
+                 <!-- Language Switcher Dropdown small -->
+                <div class="language-dropdown d-block d-lg-none ms-3">
+    <button class="language-dropdown-toggle" id="languageToggleMobile">
+        <img src="https://flagcdn.com/w40/gb.png" alt="English" class="current-flag" id="currentFlagMobile">
+        <span class="current-language" id="currentLanguageMobile">Eng</span>
+        <i class="fas fa-chevron-down ms-2" style="font-size: 12px;"></i>
+    </button>
+
+    <div class="language-dropdown-menu" id="languageDropdownMobile">
+        <div class="language-option active" data-lang="en">
+            <img src="https://flagcdn.com/w40/gb.png" class="flag-icon">
+            <span>English</span>
+        </div>
+        <div class="language-option" data-lang="sw">
+            <img src="https://flagcdn.com/w40/tz.png" class="flag-icon">
+            <span>Kiswahili</span>
+        </div>
+    </div>
+</div>
+                <a href="index.html" class="nav-item nav-link" data-translate="home">Home</a>
+                <a href="about.html" class="nav-item nav-link" data-translate="about">About</a>
+                <a href="service.html" class="nav-item nav-link" data-translate="service">Services</a>
+                <div class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" data-translate="company">Company</a>
+                    <div class="dropdown-menu bg-light m-0">
+                        <a href="feature.html" class="dropdown-item" data-translate="feature">Features</a>
+                        <a href="team.html" class="dropdown-item" data-translate="team">Our Team</a>
+                    </div>
+                </div>
+                <a href="contact.html" class="nav-item nav-link active" data-translate="contact">Contact</a>
+            </div>
+        </div>
+    </nav>
+    <!-- Navbar End -->
+
+
+    <!-- Page Header Start -->
+    <div class="container-fluid page-header py-5 mb-5 wow fadeIn" data-wow-delay="0.1s">
+        <div class="container py-5">
+            <h1 class="display-3 text-white animated slideInRight" data-translate="contact-title">Contact</h1>
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb animated slideInRight mb-0">
+                    <li class="breadcrumb-item"><a href="#" data-translate="home">Home</a></li>
+                    <li class="breadcrumb-item"><a href="#" data-translate="pages">Pages</a></li>
+                    <li class="breadcrumb-item active" aria-current="page" data-translate="contact">Contact</li>
+                </ol>
+            </nav>
+        </div>
+    </div>
+    <!-- Page Header End -->
+
+
+    <!-- Contact Start -->
+    <div class="container-xxl py-5">
+        <div class="container">
+            <div class="row g-5 justify-content-center mb-5">
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="bg-light text-center h-100 p-5">
+                        <div class="btn-square bg-white rounded-circle mx-auto mb-4" style="width: 90px; height: 90px; border: 2px solid orangered;">
+                            <i class="fa fa-phone-alt fa-2x text-primary"></i>
+                        </div>
+                        <h4 class="mb-3" data-translate="phone-number">Phone Number</h4>
+                        <p class="mb-4">+255 713 639 380</p>
+                        <a class="btn btn-primary px-4" href="tel:+255713639380">
+                            <span data-translate="call-now">Call Now</span> <i class="fa fa-arrow-right ms-2"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
+                    <div class="bg-light text-center h-100 p-5">
+                        <div class="btn-square bg-white rounded-circle mx-auto mb-4" style="width: 90px; height: 90px; border: 2px solid orangered;">
+                            <i class="fa fa-envelope-open fa-2x text-primary"></i>
+                        </div>
+                        <h4 class="mb-3" data-translate="email-address">Email Address</h4>
+                        <p class="mb-2">maftah@gmail.com</p>
+                        <a class="btn btn-primary px-4" href="mailto:maftah@gmail.com">
+                            <span data-translate="email-now">Email Now</span> <i class="fa fa-arrow-right ms-2"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
+                    <div class="bg-light text-center h-100 p-5">
+                        <div class="btn-square bg-white rounded-circle mx-auto mb-4" style="width: 90px; height: 90px; border: 2px solid orangered;">
+                            <i class="fa fa-map-marker-alt fa-2x text-primary"></i>
+                        </div>
+                        <h4 class="mb-3" data-translate="office-address">Office Address</h4>
+                        <p class="mb-2" data-translate="kijangwani-posta-full">Kijangwani Posta-Zanzibar</p>
+                        <a class="btn btn-primary px-4" href="https://maps.app.goo.gl/K1gxPVoZ2eX4fjRG7"
+                            target="blank">
+                            <span data-translate="direction">Direction</span> <i class="fa fa-arrow-right ms-2"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="row mb-5">
+                <div class="col-12 wow fadeInUp" data-wow-delay="0.1s">
+                    <iframe class="w-100"
+                        src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d9549.708685531805!2d39.2002447397762!3d-6.164452132101737!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2stz!4v1764755574039!5m2!1sen!2stz"
+                        frameborder="0" style="min-height: 450px; border:0;" allowfullscreen="" aria-hidden="false"
+                        tabindex="0"></iframe>
+                </div>
+            </div>
+            <div class="row g-5">
+                <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.1s">
+                    <p class="fw-medium text-uppercase text-primary mb-2" data-translate="contact-us">Contact Us</p>
+                    <h1 class="display-5 mb-4" data-translate="contact-queries">If You Have Any Queries, Please Feel Free To Contact Us</h1>
+                    <p class="mb-4" data-translate="contact-form-status">The contact form is currently active and ready to receive your messages.</p>
+                    <div class="row g-4">
+                        <div class="col-6">
+                            <div class="d-flex">
+                                <div class="flex-shrink-0 btn-square bg-primary rounded-circle">
+                                    <i class="fa fa-phone-alt text-white"></i>
+                                </div>
+                                <div class="ms-3">
+                                    <h6 data-translate="call-us">Call Us</h6>
+                                    <span>+255 713 639 380</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="d-flex">
+                                <div class="flex-shrink-0 btn-square bg-primary rounded-circle">
+                                    <i class="fa fa-envelope text-white"></i>
+                                </div>
+                                <div class="ms-3">
+                                    <h6 data-translate="mail-us">Mail Us</h6>
+                                    <span>maftah@gmail.com</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.5s">
+                    <form>
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <div class="form-floating">
+                                    <input type="text" class="form-control" id="name" placeholder="Your Name">
+                                    <label for="name" data-translate="your-name">Your Name</label>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-floating">
+                                    <input type="email" class="form-control" id="email" placeholder="Your Email">
+                                    <label for="email" data-translate="your-email">Your Email</label>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <div class="form-floating">
+                                    <input type="text" class="form-control" id="subject" placeholder="Subject">
+                                    <label for="subject" data-translate="subject">Subject</label>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <div class="form-floating">
+                                    <textarea class="form-control" placeholder="Leave a message here" id="message"
+                                        style="height: 150px"></textarea>
+                                    <label for="message" data-translate="message">Message</label>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <button class="btn btn-primary py-3 px-5" type="submit" data-translate="send-message">Send Message</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Contact End -->
+
+
+    <!-- Footer Start -->
+    <div class="container-fluid bg-dark footer mt-5 py-5 wow fadeIn" data-wow-delay="0.1s">
+        <div class="container py-5">
+            <div class="row g-5">
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="text-white mb-4" data-translate="our-office">Our Office</h5>
+                    <p class="mb-2"><i class="fa fa-map-marker-alt me-3"></i><span data-translate="kijangwani-posta">Kijangwani Posta</span>, Zanzibar</p>
+                    <p class="mb-2"><i class="fa fa-phone-alt me-3"></i>+255 713 639 380</p>
+                    <p class="mb-2"><i class="fa fa-envelope me-3"></i>maftah@gmail.com</p>
+                    <div class="d-flex pt-3">
+                        <a class="btn btn-square btn-primary rounded-circle me-2" href=""><i
+                                class="fab fa-twitter"></i></a>
+                        <a class="btn btn-square btn-primary rounded-circle me-2" href=""><i
+                                class="fab fa-facebook-f"></i></a>
+                        <a class="btn btn-square btn-primary rounded-circle me-2" href=""><i
+                                class="fab fa-youtube"></i></a>
+                        <a class="btn btn-square btn-primary rounded-circle me-2" href=""><i
+                                class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="text-white mb-4" data-translate="quick-links">Quick Links</h5>
+                    <a class="btn btn-link" href="" data-translate="about">About Us</a>
+                    <a class="btn btn-link" href="" data-translate="contact">Contact Us</a>
+                    <a class="btn btn-link" href="" data-translate="service">Our Services</a>
+                    <a class="btn btn-link" href="" data-translate="terms-condition">Terms & Condition</a>
+                    <a class="btn btn-link" href="" data-translate="support">Support</a>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="text-white mb-4" data-translate="business-hours">Business Hours</h5>
+                    <p class="mb-1" data-translate="monday-friday">Monday - Friday</p>
+                    <h6 class="text-light">08:30 am - 03:00 pm</h6>
+                    <p class="mb-1" data-translate="saturday">Saturday</p>
+                    <h6 class="text-light">09:00 am - 12:00 pm</h6>
+                    <p class="mb-1" data-translate="sunday">Sunday</p>
+                    <h6 class="text-light" data-translate="closed">Closed</h6>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="text-white mb-4" data-translate="newsletter">Newsletter</h5>
+                    <p data-translate="dream-together">We complete your dream together.</p>
+                    <div class="position-relative w-100">
+                        <input class="form-control bg-transparent w-100 py-3 ps-4 pe-5" type="text"
+                            placeholder="Your email" data-translate="your-email">
+                        <button type="button"
+                            class="btn btn-primary py-2 position-absolute top-0 end-0 mt-2 me-2" data-translate="signup">SignUp</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Footer End -->
+
+    <!-- Copyright Start -->
+    <div class="container-fluid copyright bg-dark py-4">
+        <div class="container text-center">
+            <p class="mb-2">
+                <span data-translate="copyright">Copyright</span> &copy; 
+                <a class="fw-semi-bold" href="#"><span data-translate="company-name-footer">Maftah Zanzibar Limited</span></a>, 
+                <span data-translate="all-rights">All Right Reserved.</span>
+            </p>
+        </div>
+    </div>
+    <!-- Copyright End -->
+
+
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-lg btn-primary btn-lg-square rounded-circle back-to-top"><i
+            class="bi bi-arrow-up"></i></a>
+
+
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+    <script src="lib/counterup/counterup.min.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+    
+    <!-- Translation Script -->
+    <script src="./js/contact.js"></script>
+
+    <script>
+        function setupLanguageDropdown(toggleId, menuId) {
+    const toggle = document.getElementById(toggleId);
+    const menu = document.getElementById(menuId);
+
+    if (toggle && menu) {
+        toggle.addEventListener("click", () => {
+            menu.classList.toggle("show");
+        });
+    }
+}
+
+setupLanguageDropdown("languageToggle", "languageDropdown"); // desktop
+setupLanguageDropdown("languageToggleMobile", "languageDropdownMobile"); // mobile
+
+    </script>
+    
+</body>
+
+</html>

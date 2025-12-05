@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Maftah Zanzibar Limited - Debts Recovery Services</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="" name="keywords">
+    <meta content="" name="description">
+
+    <!-- Favicon -->
+    <link href="img/logo.png" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600&family=Rubik:wght@500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/debts.css">
+    
+    <style>
+        /* Additional inline styles for language switcher */
+        .language-dropdown {
+            position: relative;
+            display: inline-block;
+            z-index: 99999 !important;
+        }
+        
+        .language-dropdown-toggle {
+            background: transparent;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            color: white;
+            padding: 5px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .language-dropdown-toggle:hover {
+            background: rgba(255, 255, 255, 0.1);
+        }
+        
+        .language-dropdown-menu {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            background: white;
+            min-width: 150px;
+            border-radius: 5px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+            z-index: 999999;
+            margin-top: 5px;
+        }
+        
+        .language-dropdown-menu.show {
+            display: block;
+        }
+        
+        .language-option {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 10px 15px;
+            cursor: pointer;
+            border-bottom: 1px solid #eee;
+            color: #333;
+        }
+        
+        .language-option:last-child {
+            border-bottom: none;
+        }
+        
+        .language-option:hover {
+            background: #f8f9fa;
+        }
+        
+        .language-option.active {
+            background: #f0f7ff;
+            color: #0d6efd;
+        }
+        
+        .flag-icon, .current-flag {
+            width: 20px;
+            height: 15px;
+            border-radius: 2px;
+            object-fit: cover;
+        }
+        
+        .current-language {
+            font-size: 14px;
+        }
+
+        @media (max-width: 991px) {
+            .language-dropdown-menu {
+                position: fixed;
+                top: 70px;
+                right: 10px;
+                width: 160px;
+                border-radius: 8px;
+            }
+
+            .language-dropdown-toggle {
+                width: 100%;
+                justify-content: flex-start;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Spinner Start -->
+    <div id="spinner"
+        class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div class="spinner-border text-primary" role="status" style="width: 3rem; height: 3rem;"></div>
+    </div>
+    <!-- Spinner End -->
+
+    <!-- Topbar Start -->
+    <div class="container-fluid bg-dark px-0">
+        <div class="row g-0 d-none d-lg-flex">
+            <div class="col-lg-6 ps-5 text-start">
+                <div class="h-100 d-inline-flex align-items-center text-white">
+                    <!-- Language Switcher Dropdown -->
+                    <div class="language-dropdown me-3">
+                        <button class="language-dropdown-toggle" id="languageToggle">
+                            <img src="https://flagcdn.com/w40/gb.png" alt="English" class="current-flag" id="currentFlag">
+                            <span class="current-language" id="currentLanguage">Eng</span>
+                            <i class="fas fa-chevron-down ms-2" style="font-size: 12px;"></i>
+                        </button>
+                        <div class="language-dropdown-menu" id="languageDropdown">
+                            <div class="language-option active" data-lang="en">
+                                <img src="https://flagcdn.com/w40/gb.png" alt="English" class="flag-icon">
+                                <span>English</span>
+                            </div>
+                            <div class="language-option" data-lang="sw">
+                                <img src="https://flagcdn.com/w40/tz.png" alt="Swahili" class="flag-icon">
+                                <span>Kiswahili</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <a class="btn btn-link text-light" href=""><i class="fab fa-facebook-f"></i></a>
+                    <a class="btn btn-link text-light" href=""><i class="fab fa-twitter"></i></a>
+                    <a class="btn btn-link text-light" href=""><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="col-lg-6 text-end">
+                <div class="h-100 topbar-right d-inline-flex align-items-center text-white py-2 px-5" style="gap: 10px;">
+                    <span class="fs-5 fw-bold me-2"><i class="fa fa-phone-alt me-2"></i></span>
+                    <span class="fs-5 fw-bold">+255 713 639 380</span>
+                    <span>|</span>
+                    <span class="fs-5 fw-bold me-2"><i class="fa fa-map-marker-alt me-3"></i></span>
+                    <span class="fs-5 fw-bold" data-translate="kijangwani-posta">Kijangwani Posta</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Topbar End -->
+
+    <!-- Navbar Start -->
+    <nav class="navbar navbar-expand-lg bg-white navbar-light sticky-top py-0 pe-5">
+        <a href="index.html" class="navbar-brand ps-5 me-0">
+            <h1 class="text-white m-0">Maftah</h1>
+        </a>
+        <button type="button" class="navbar-toggler me-0" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarCollapse">
+            <a href="index.html" class="navbar-logo ps-5 me-0">
+                <img src="img/logo.png" alt="" style="width: 80px; height: 80px;">
+            </a>
+            <div class="navbar-nav ms-auto p-4 p-lg-0">
+
+                 <!-- Language Switcher Dropdown small -->
+                <div class="language-dropdown d-block d-lg-none ms-3">
+    <button class="language-dropdown-toggle" id="languageToggleMobile">
+        <img src="https://flagcdn.com/w40/gb.png" alt="English" class="current-flag" id="currentFlagMobile">
+        <span class="current-language" id="currentLanguageMobile">Eng</span>
+        <i class="fas fa-chevron-down ms-2" style="font-size: 12px;"></i>
+    </button>
+
+    <div class="language-dropdown-menu" id="languageDropdownMobile">
+        <div class="language-option active" data-lang="en">
+            <img src="https://flagcdn.com/w40/gb.png" class="flag-icon">
+            <span>English</span>
+        </div>
+        <div class="language-option" data-lang="sw">
+            <img src="https://flagcdn.com/w40/tz.png" class="flag-icon">
+            <span>Kiswahili</span>
+        </div>
+    </div>
+</div>
+                <a href="index.html" class="nav-item nav-link" data-translate="home">Home</a>
+                <a href="about.html" class="nav-item nav-link" data-translate="about">About</a>
+                <a href="service.html" class="nav-item nav-link active" data-translate="service">Services</a>
+                <div class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" data-translate="company">Company</a>
+                    <div class="dropdown-menu bg-light m-0">
+                        <a href="feature.html" class="dropdown-item" data-translate="feature">Features</a>
+                        <a href="team.html" class="dropdown-item" data-translate="team">Our Team</a>
+                    </div>
+                </div>
+                <a href="contact.html" class="nav-item nav-link" data-translate="contact">Contact</a>
+            </div>
+        </div>
+    </nav>
+    <!-- Navbar End -->
+
+    <!-- Page Header Start -->
+    <div class="container-fluid page-header py-5 mb-5 wow fadeIn" data-wow-delay="0.1s">
+        <div class="container py-5">
+            <h1 class="display-3 text-white animated slideInRight" data-translate="services-title">Debts Recovery Services</h1>
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb animated slideInRight mb-0">
+                    <li class="breadcrumb-item"><a href="index.html" data-translate="home">Home</a></li>
+                    <li class="breadcrumb-item"><a href="#" data-translate="pages">Company</a></li>
+                    <li class="breadcrumb-item active" aria-current="page" data-translate="services">Debts Recovery</li>
+                </ol>
+            </nav>
+        </div>
+    </div>
+    <!-- Page Header End -->
+
+    <!-- Debts Recovery Services Section Start -->
+    <section class="debts-services">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-translate="professional-services">Professional Debts Recovery Services</h2>
+                <p data-translate="service-description">Expert debt collection services to help businesses recover outstanding payments efficiently and professionally</p>
+            </div>
+
+            <div class="content-container">
+                <!-- Left Side: Description -->
+                <div class="description-content">
+                    <h3 data-translate="effective-collection">Effective Debt Collection Solutions</h3>
+                    <p data-translate="company-intro">
+                        At Maftah Zanzibar Limited, we specialize in professional debt recovery services that help 
+                        businesses collect outstanding payments while maintaining positive customer relationships. 
+                        Our strategic approach combines legal expertise with diplomatic negotiation.
+                    </p>
+                    
+                    <p data-translate="debt-impact">
+                        We understand that unpaid debts can significantly impact your cash flow and business operations. 
+                        Our team of debt recovery experts employs proven strategies to recover your money efficiently, 
+                        legally, and with the utmost professionalism.
+                    </p>
+                    
+                    <ul class="service-features">
+                        <li><i class="fas fa-check-circle"></i> <span data-translate="feature1">Professional debt collection strategies</span></li>
+                        <li><i class="fas fa-check-circle"></i> <span data-translate="feature2">Legal compliance and documentation</span></li>
+                        <li><i class="fas fa-check-circle"></i> <span data-translate="feature3">Diplomatic negotiation and mediation</span></li>
+                        <li><i class="fas fa-check-circle"></i> <span data-translate="feature4">Skip tracing and debtor location services</span></li>
+                        <li><i class="fas fa-check-circle"></i> <span data-translate="feature5">Customized recovery plans for different debt types</span></li>
+                        <li><i class="fas fa-check-circle"></i> <span data-translate="feature6">Transparent reporting and progress updates</span></li>
+                    </ul>
+                    
+                    <div class="service-benefits">
+                        <div class="benefit-item">
+                            <i class="fas fa-gavel"></i>
+                            <h4 data-translate="benefit1-title">Legal Expertise</h4>
+                            <p data-translate="benefit1-desc">Comprehensive knowledge of debt collection laws and regulations</p>
+                        </div>
+                        
+                        <div class="benefit-item">
+                            <i class="fas fa-chart-line"></i>
+                            <h4 data-translate="benefit2-title">High Success Rate</h4>
+                            <p data-translate="benefit2-desc">Proven track record of successful debt recovery cases</p>
+                        </div>
+                        
+                        <div class="benefit-item">
+                            <i class="fas fa-handshake"></i>
+                            <h4 data-translate="benefit3-title">Professional Approach</h4>
+                            <p data-translate="benefit3-desc">Maintains positive relationships while recovering debts</p>
+                        </div>
+                        
+                        <div class="benefit-item">
+                            <i class="fas fa-shield-alt"></i>
+                            <h4 data-translate="benefit4-title">Confidential Service</h4>
+                            <p data-translate="benefit4-desc">Secure and confidential handling of all debt recovery matters</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Side: Image Slider -->
+                <div class="slider-container" id="sliderContainer">
+                    <div class="image-slider" id="imageSlider">
+                        <div class="slider-images">
+                            <!-- Slide 1 -->
+                            <img src="./img/debts/debts-1.jpg" alt="Debt Recovery Consultation" class="slider-image active">
+                            <div class="image-overlay">
+                                <div class="image-overlay-content">
+                                    <h3 class="image-title" data-translate="slide1-title">Professional Consultation</h3>
+                                    <p class="image-desc" data-translate="slide1-desc">Expert analysis of debt recovery cases</p>
+                                </div>
+                            </div>
+                            
+                            <!-- Slide 2 -->
+                            <img src="./img/debts/debts-2.png" alt="Legal Documentation" class="slider-image">
+                            <div class="image-overlay">
+                                <div class="image-overlay-content">
+                                    <h3 class="image-title" data-translate="slide2-title">Legal Documentation</h3>
+                                    <p class="image-desc" data-translate="slide2-desc">Proper documentation for debt recovery cases</p>
+                                </div>
+                            </div>
+                            
+                            <!-- Slide 3 -->
+                            <img src="./img/debts/debts-3.jpg" alt="Negotiation Process" class="slider-image">
+                            <div class="image-overlay">
+                                <div class="image-overlay-content">
+                                    <h3 class="image-title" data-translate="slide3-title">Professional Negotiation</h3>
+                                    <p class="image-desc" data-translate="slide3-desc">Diplomatic negotiation for debt settlement</p>
+                                </div>
+                            </div>
+                            
+                            <!-- Slide 4 -->
+                            <img src="./img/debts/debts-5.jpg" alt="Payment Recovery" class="slider-image">
+                            <div class="image-overlay">
+                                <div class="image-overlay-content">
+                                    <h3 class="image-title" data-translate="slide4-title">Payment Recovery</h3>
+                                    <p class="image-desc" data-translate="slide4-desc">Efficient collection and recovery process</p>
+                                </div>
+                            </div>
+                            
+                            <!-- Slide 5 -->
+                            <img src="./img/debts/debts-4.jpg" alt="Client Reporting" class="slider-image">
+                            <div class="image-overlay">
+                                <div class="image-overlay-content">
+                                    <h3 class="image-title" data-translate="slide5-title">Progress Reporting</h3>
+                                    <p class="image-desc" data-translate="slide5-desc">Regular updates and transparent reporting</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Navigation Buttons -->
+                        <div class="slider-nav">
+                            <button class="slider-btn prev-btn">
+                                <i class="fas fa-chevron-left"></i>
+                            </button>
+                            <button class="slider-btn next-btn">
+                                <i class="fas fa-chevron-right"></i>
+                            </button>
+                        </div>
+                        
+                        <!-- Slider Dots -->
+                        <div class="slider-dots" id="sliderDots">
+                            <!-- Dots will be generated by JavaScript -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Debts Recovery Services Section End -->
+
+    <!-- Footer Start -->
+    <div class="container-fluid bg-dark footer mt-5 py-5 wow fadeIn" data-wow-delay="0.1s">
+        <div class="container py-5">
+            <div class="row g-5">
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="text-white mb-4" data-translate="our-office">Our Office</h5>
+                    <p class="mb-2"><i class="fa fa-map-marker-alt me-3"></i><span data-translate="kijangwani-posta">Kijangwani Posta</span>, Zanzibar</p>
+                    <p class="mb-2"><i class="fa fa-phone-alt me-3"></i>+255 713 639 380</p>
+                    <p class="mb-2"><i class="fa fa-envelope me-3"></i>maftah@gmail.com</p>
+                    <div class="d-flex pt-3">
+                        <a class="btn btn-square btn-primary rounded-circle me-2" href=""><i class="fab fa-twitter"></i></a>
+                        <a class="btn btn-square btn-primary rounded-circle me-2" href=""><i class="fab fa-facebook-f"></i></a>
+                        <a class="btn btn-square btn-primary rounded-circle me-2" href=""><i class="fab fa-youtube"></i></a>
+                        <a class="btn btn-square btn-primary rounded-circle me-2" href=""><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="text-white mb-4" data-translate="quick-links">Quick Links</h5>
+                    <a class="btn btn-link" href="about.html" data-translate="about">About Us</a>
+                    <a class="btn btn-link" href="contact.html" data-translate="contact">Contact Us</a>
+                    <a class="btn btn-link" href="service.html" data-translate="service">Our Services</a>
+                    <a class="btn btn-link" href="" data-translate="terms-condition">Terms & Condition</a>
+                    <a class="btn btn-link" href="" data-translate="support">Support</a>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="text-white mb-4" data-translate="business-hours">Business Hours</h5>
+                    <p class="mb-1" data-translate="monday-friday">Monday - Friday</p>
+                    <h6 class="text-light">08:30 am - 03:00 pm</h6>
+                    <p class="mb-1" data-translate="saturday">Saturday</p>
+                    <h6 class="text-light">09:00 am - 12:00 pm</h6>
+                    <p class="mb-1" data-translate="sunday">Sunday</p>
+                    <h6 class="text-light" data-translate="closed">Closed</h6>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="text-white mb-4" data-translate="newsletter">Newsletter</h5>
+                    <p data-translate="dream-together">We complete your dream together.</p>
+                    <div class="position-relative w-100">
+                        <input class="form-control bg-transparent w-100 py-3 ps-4 pe-5" type="text"
+                            placeholder="Your email" data-translate="your-email">
+                        <button type="button"
+                            class="btn btn-primary py-2 position-absolute top-0 end-0 mt-2 me-2" data-translate="signup">SignUp</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Footer End -->
+
+    <!-- Copyright Start -->
+    <div class="container-fluid copyright bg-dark py-4">
+        <div class="container text-center">
+            <p class="mb-2">
+                <span data-translate="copyright">Copyright</span> &copy; 
+                <a class="fw-semi-bold" href="#"><span data-translate="company-name-footer">Maftah Zanzibar Limited</span></a>, 
+                <span data-translate="all-rights">All Right Reserved.</span>
+            </p>
+        </div>
+    </div>
+    <!-- Copyright End -->
+
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-lg btn-primary btn-lg-square rounded-circle back-to-top"><i
+            class="bi bi-arrow-up"></i></a>
+
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+    <script src="lib/counterup/counterup.min.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+    
+    <!-- Debts Recovery Script -->
+    <script src="./js/debts.js"></script>
+    
+    <!-- Translation Script -->
+    <script>
+        // Translation dictionary
+        const translations = {
+            en: {
+                // Navbar & Header
+                "home": "Home",
+                "about": "About",
+                "service": "Services",
+                "company": "Company",
+                "feature": "Features",
+                "team": "Our Team",
+                "contact": "Contact",
+                "services-title": "Debts Recovery Services",
+                "pages": "Company",
+                "services": "Debts Recovery",
+                
+                // Main Content
+                "professional-services": "Professional Debts Recovery Services",
+                "service-description": "Expert debt collection services to help businesses recover outstanding payments efficiently and professionally",
+                "effective-collection": "Effective Debt Collection Solutions",
+                "company-intro": "At Maftah Zanzibar Limited, we specialize in professional debt recovery services that help businesses collect outstanding payments while maintaining positive customer relationships. Our strategic approach combines legal expertise with diplomatic negotiation.",
+                "debt-impact": "We understand that unpaid debts can significantly impact your cash flow and business operations. Our team of debt recovery experts employs proven strategies to recover your money efficiently, legally, and with the utmost professionalism.",
+                
+                // Features
+                "feature1": "Professional debt collection strategies",
+                "feature2": "Legal compliance and documentation",
+                "feature3": "Diplomatic negotiation and mediation",
+                "feature4": "Skip tracing and debtor location services",
+                "feature5": "Customized recovery plans for different debt types",
+                "feature6": "Transparent reporting and progress updates",
+                
+                // Benefits
+                "benefit1-title": "Legal Expertise",
+                "benefit1-desc": "Comprehensive knowledge of debt collection laws and regulations",
+                "benefit2-title": "High Success Rate",
+                "benefit2-desc": "Proven track record of successful debt recovery cases",
+                "benefit3-title": "Professional Approach",
+                "benefit3-desc": "Maintains positive relationships while recovering debts",
+                "benefit4-title": "Confidential Service",
+                "benefit4-desc": "Secure and confidential handling of all debt recovery matters",
+                
+                // Slider Text
+                "slide1-title": "Professional Consultation",
+                "slide1-desc": "Expert analysis of debt recovery cases",
+                "slide2-title": "Legal Documentation",
+                "slide2-desc": "Proper documentation for debt recovery cases",
+                "slide3-title": "Professional Negotiation",
+                "slide3-desc": "Diplomatic negotiation for debt settlement",
+                "slide4-title": "Payment Recovery",
+                "slide4-desc": "Efficient collection and recovery process",
+                "slide5-title": "Progress Reporting",
+                "slide5-desc": "Regular updates and transparent reporting",
+                
+                // Footer
+                "our-office": "Our Office",
+                "kijangwani-posta": "Kijangwani Posta",
+                "quick-links": "Quick Links",
+                "business-hours": "Business Hours",
+                "monday-friday": "Monday - Friday",
+                "saturday": "Saturday",
+                "sunday": "Sunday",
+                "closed": "Closed",
+                "newsletter": "Newsletter",
+                "dream-together": "We complete your dream together.",
+                "your-email": "Your email",
+                "signup": "SignUp",
+                "copyright": "Copyright",
+                "company-name-footer": "Maftah Zanzibar Limited",
+                "all-rights": "All Right Reserved.",
+                "terms-condition": "Terms & Condition",
+                "support": "Support"
+            },
+            
+            sw: {
+                // Navbar & Header
+                "home": "Nyumbani",
+                "about": "Kuhusu",
+                "service": "Huduma",
+                "company": "Kampuni",
+                "feature": "Vipengele",
+                "team": "Timu Yetu",
+                "contact": "Wasiliana",
+                "services-title": "Huduma za Urejeshaji Deni",
+                "pages": "Kampuni",
+                "services": "Urejeshaji Deni",
+                
+                // Main Content
+                "professional-services": "Huduma za Kitaalamu za Urejeshaji Deni",
+                "service-description": "Huduma za ukusanyaji deni za kitaalamu kusaidia biashara kurejesha malipo yasiyolipwa kwa ufanisi na kitaalamu",
+                "effective-collection": "Suluhisho Thabiti za Ukusanyaji Deni",
+                "company-intro": "Katika Maftah Zanzibar Limited, tunazingatia huduma za kitaalamu za urejeshaji deni zinazosaidia biashara kukusanya malipo yasiyolipwa huku tukidumisha uhusiano mzuri na wateja. Mbinu yetu ya kimkakati inachanganya utaalamu wa kisheria na mazungumzo ya kidiplomasia.",
+                "debt-impact": "Tunaelewa kuwa deni zisizolipwa zinaweza kuathiri kwa kiasi kikubwa mtiririko wako wa pesa na shughuli za biashara. Timu yetu ya wataalamu wa urejeshaji deni hutumia mikakati iliyothibitishwa kurejesha pesa yako kwa ufanisi, kisheria, na kwa ufundi wa juu kabisa.",
+                
+                // Features
+                "feature1": "Mikakati ya kitaalamu ya ukusanyaji deni",
+                "feature2": "Uzingatiaji wa sheria na hati",
+                "feature3": "Mazungumzo ya kidiplomasia na upatanishi",
+                "feature4": "Huduma za kufuatilia na kupata mahali pa wadeni",
+                "feature5": "Mipango ya urejeshaji iliyobinafsishwa kwa aina tofauti za deni",
+                "feature6": "Uruhusiano wa uwazi na sasisho za maendeleo",
+                
+                // Benefits
+                "benefit1-title": "Utaalamu wa Kisheria",
+                "benefit1-desc": "Ujuzi kamili wa sheria na kanuni za ukusanyaji deni",
+                "benefit2-title": "Kiwango cha Juu cha Mafanikio",
+                "benefit2-desc": "Historia iliyothibitishwa ya kesi za mafanikio ya urejeshaji deni",
+                "benefit3-title": "Mbinu ya Kitaalamu",
+                "benefit3-desc": "Hudumia uhusiano mzuri huku tukirejesha deni",
+                "benefit4-title": "Huduma ya Siri",
+                "benefit4-desc": "Ushughulikiaji salama na wa siri wa masuala yote ya urejeshaji deni",
+                
+                // Slider Text
+                "slide1-title": "Ushauri wa Kitaalamu",
+                "slide1-desc": "Uchambuzi wa kitaalamu wa kesi za urejeshaji deni",
+                "slide2-title": "Hati za Kisheria",
+                "slide2-desc": "Hati sahihi za kesi za urejeshaji deni",
+                "slide3-title": "Mazungumzo ya Kitaalamu",
+                "slide3-desc": "Mazungumzo ya kidiplomasia kwa malipo ya deni",
+                "slide4-title": "Urejeshaji wa Malipo",
+                "slide4-desc": "Mchakato wa ufanisi wa ukusanyaji na urejeshaji",
+                "slide5-title": "Uruhusiano wa Maendeleo",
+                "slide5-desc": "Sasisho za mara kwa mara na uruhusiano wa uwazi",
+                
+                // Footer
+                "our-office": "Ofisi Yetu",
+                "kijangwani-posta": "Kijangwani Posta",
+                "quick-links": "Viungo vya Haraka",
+                "business-hours": "Masaa ya Biashara",
+                "monday-friday": "Jumatatu - Ijumaa",
+                "saturday": "Jumamosi",
+                "sunday": "Jumapili",
+                "closed": "Imefungwa",
+                "newsletter": "Barua pepe ya habari",
+                "dream-together": "Tunakamilisha ndoto yako pamoja.",
+                "your-email": "Barua pepe yako",
+                "signup": "Jisajili",
+                "copyright": "Hakimiliki",
+                "company-name-footer": "Maftah Zanzibar Limited",
+                "all-rights": "Haki zote zimehifadhiwa.",
+                "terms-condition": "Sheria & Masharti",
+                "support": "Usaidizi"
+            }
+        };
+
+        // Current language
+        let currentLang = 'en';
+
+        // Function to translate the page
+        function translatePage(lang) {
+            // Update all elements with data-translate attribute
+            document.querySelectorAll('[data-translate]').forEach(element => {
+                const key = element.getAttribute('data-translate');
+                if (translations[lang] && translations[lang][key]) {
+                    element.textContent = translations[lang][key];
+                    
+                    // Handle input placeholders
+                    if (element.hasAttribute('placeholder')) {
+                        element.setAttribute('placeholder', translations[lang][key]);
+                    }
+                }
+            });
+            
+            // Update current language
+            currentLang = lang;
+            localStorage.setItem('preferredLanguage', lang);
+        }
+
+        // Initialize language from localStorage or default to English
+        document.addEventListener('DOMContentLoaded', function() {
+            const savedLang = localStorage.getItem('preferredLanguage') || 'en';
+            translatePage(savedLang);
+            
+            // Update language switcher UI
+            const languageOptions = document.querySelectorAll('.language-option');
+            languageOptions.forEach(option => {
+                if (option.getAttribute('data-lang') === savedLang) {
+                    option.classList.add('active');
+                    
+                    // Update toggle button
+                    const flagImg = option.querySelector('img').src;
+                    const languageText = option.querySelector('span').textContent;
+                    
+                    document.getElementById('currentFlag').src = flagImg;
+                    document.getElementById('currentLanguage').textContent = 
+                        languageText === 'English' ? 'Eng' : 'Swa';
+                } else {
+                    option.classList.remove('active');
+                }
+            });
+        });
+
+        // Language switcher functionality
+        const languageToggle = document.getElementById('languageToggle');
+        const languageDropdown = document.getElementById('languageDropdown');
+        const languageOptions = document.querySelectorAll('.language-option');
+
+        if (languageToggle) {
+            languageToggle.addEventListener('click', function(e) {
+                e.stopPropagation();
+                languageDropdown.classList.toggle('show');
+            });
+
+            // Close dropdown when clicking outside
+            document.addEventListener('click', function(e) {
+                if (!languageToggle.contains(e.target) && !languageDropdown.contains(e.target)) {
+                    languageDropdown.classList.remove('show');
+                }
+            });
+
+            // Handle language selection
+            languageOptions.forEach(option => {
+                option.addEventListener('click', function() {
+                    const lang = this.getAttribute('data-lang');
+                    
+                    // Remove active class from all options
+                    languageOptions.forEach(opt => opt.classList.remove('active'));
+                    
+                    // Add active class to selected option
+                    this.classList.add('active');
+                    
+                    // Update toggle button
+                    const flagImg = this.querySelector('img').src;
+                    const languageText = this.querySelector('span').textContent;
+                    
+                    document.getElementById('currentFlag').src = flagImg;
+                    document.getElementById('currentLanguage').textContent = 
+                        languageText === 'English' ? 'Eng' : 'Swa';
+                    
+                    // Translate page
+                    translatePage(lang);
+                    
+                    // Close dropdown
+                    languageDropdown.classList.remove('show');
+                });
+            });
+        }
+    </script>
+
+    <script>
+        function setupLanguageDropdown(toggleId, menuId) {
+    const toggle = document.getElementById(toggleId);
+    const menu = document.getElementById(menuId);
+
+    if (toggle && menu) {
+        toggle.addEventListener("click", () => {
+            menu.classList.toggle("show");
+        });
+    }
+}
+
+setupLanguageDropdown("languageToggle", "languageDropdown"); // desktop
+setupLanguageDropdown("languageToggleMobile", "languageDropdownMobile"); // mobile
+
+    </script>
+</body>
+</html>

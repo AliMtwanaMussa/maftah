@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title data-translate="title">Maftah Zanzibar Limited - Security Services</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="" name="keywords">
+    <meta content="" name="description">
+
+    <!-- Favicon -->
+    <link href="img/logo.png" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600&family=Rubik:wght@500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/security.css">
+    
+   
+</head>
+
+<body>
+    <!-- Spinner Start -->
+    <div id="spinner"
+        class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div class="spinner-border text-primary" role="status" style="width: 3rem; height: 3rem;"></div>
+    </div>
+    <!-- Spinner End -->
+
+    <!-- Topbar Start -->
+    <div class="container-fluid bg-dark px-0">
+        <div class="row g-0 d-none d-lg-flex">
+            <div class="col-lg-6 ps-5 text-start">
+                <div class="h-100 d-inline-flex align-items-center text-white">
+                    <!-- Language Switcher Dropdown -->
+                    <div class="language-dropdown me-3">
+                        <button class="language-dropdown-toggle" id="languageToggle">
+                            <img src="https://flagcdn.com/w40/gb.png" alt="English" class="current-flag" id="currentFlag">
+                            <span class="current-language" id="currentLanguage">Eng</span>
+                            <i class="fas fa-chevron-down ms-2" style="font-size: 12px;"></i>
+                        </button>
+                        <div class="language-dropdown-menu" id="languageDropdown">
+                            <div class="language-option active" data-lang="en">
+                                <img src="https://flagcdn.com/w40/gb.png" alt="English" class="flag-icon">
+                                <span>English</span>
+                            </div>
+                            <div class="language-option" data-lang="sw">
+                                <img src="https://flagcdn.com/w40/tz.png" alt="Swahili" class="flag-icon">
+                                <span>Kiswahili</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <a class="btn btn-link text-light" href=""><i class="fab fa-facebook-f"></i></a>
+                    <a class="btn btn-link text-light" href=""><i class="fab fa-twitter"></i></a>
+                    <a class="btn btn-link text-light" href=""><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="col-lg-6 text-end">
+                <div class="h-100 topbar-right d-inline-flex align-items-center text-white py-2 px-5" style="gap: 10px;">
+                    <span class="fs-5 fw-bold me-2"><i class="fa fa-phone-alt me-2"></i></span>
+                    <span class="fs-5 fw-bold">+255 713 639 380</span>
+                    <span>|</span>
+                    <span class="fs-5 fw-bold me-2"><i class="fa fa-map-marker-alt me-3"></i></span>
+                    <span class="fs-5 fw-bold" data-translate="kijangwani-posta">Kijangwani Posta</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Topbar End -->
+
+    <!-- Navbar Start -->
+    <nav class="navbar navbar-expand-lg bg-white navbar-light sticky-top py-0 pe-5">
+        <a href="index.html" class="navbar-brand ps-5 me-0">
+            <h1 class="text-white m-0" data-translate="company-name">Maftah</h1>
+        </a>
+        <button type="button" class="navbar-toggler me-0" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarCollapse">
+            <a href="index.html" class="navbar-logo ps-5 me-0">
+                <img src="img/logo.png" alt="Maftah Logo" style="width: 80px; height: 80px;">
+            </a>
+            <div class="navbar-nav ms-auto p-4 p-lg-0">
+                 <!-- Language Switcher Dropdown small -->
+                <div class="language-dropdown d-block d-lg-none ms-3">
+    <button class="language-dropdown-toggle" id="languageToggleMobile">
+        <img src="https://flagcdn.com/w40/gb.png" alt="English" class="current-flag" id="currentFlagMobile">
+        <span class="current-language" id="currentLanguageMobile">Eng</span>
+        <i class="fas fa-chevron-down ms-2" style="font-size: 12px;"></i>
+    </button>
+
+    <div class="language-dropdown-menu" id="languageDropdownMobile">
+        <div class="language-option active" data-lang="en">
+            <img src="https://flagcdn.com/w40/gb.png" class="flag-icon">
+            <span>English</span>
+        </div>
+        <div class="language-option" data-lang="sw">
+            <img src="https://flagcdn.com/w40/tz.png" class="flag-icon">
+            <span>Kiswahili</span>
+        </div>
+    </div>
+</div>
+                <a href="index.html" class="nav-item nav-link" data-translate="home">Home</a>
+                <a href="about.html" class="nav-item nav-link" data-translate="about">About</a>
+                <a href="service.html" class="nav-item nav-link active" data-translate="service">Services</a>
+                <div class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" data-translate="company">Company</a>
+                    <div class="dropdown-menu bg-light m-0">
+                        <a href="feature.html" class="dropdown-item" data-translate="feature">Features</a>
+                        <a href="team.html" class="dropdown-item" data-translate="team">Our Team</a>
+                    </div>
+                </div>
+                <a href="contact.html" class="nav-item nav-link" data-translate="contact">Contact</a>
+            </div>
+        </div>
+    </nav>
+    <!-- Navbar End -->
+
+   <!-- Page Header Start -->
+<div class="container-fluid security-page-header py-5 mb-5 wow fadeIn" data-wow-delay="0.1s">
+    <div class="container py-5">
+        <h1 class="display-3 text-white animated slideInRight" data-translate="services-title">
+            Our Services
+        </h1>
+        <nav aria-label="breadcrumb">
+            <ol class="security-breadcrumb breadcrumb animated slideInRight mb-0">
+                <li class="breadcrumb-item">
+                    <a href="index.html" data-translate="home">Home</a>
+                </li>
+                <li class="breadcrumb-item">
+                    <a href="#" data-translate="pages">Company</a>
+                </li>
+                <li class="breadcrumb-item active" aria-current="page" data-translate="services">Services</li>
+            </ol>
+        </nav>
+    </div>
+</div>
+<!-- Page Header End -->
+
+
+    <!-- Security Services Section Start -->
+    <section class="security-services">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-translate="professional-security-solutions">Professional Security Solutions</h2>
+                <p data-translate="security-description">Comprehensive security services to protect your business, property, and assets in Zanzibar</p>
+            </div>
+
+            <div class="content-container">
+                <!-- Left Side: Description -->
+                <div class="description-content">
+                    <h3 data-translate="advanced-security-protection">Advanced Security Protection</h3>
+                    <p data-translate="security-intro-1">
+                        At Maftah Zanzibar Limited, we provide state-of-the-art security solutions tailored to meet 
+                        the unique needs of businesses and individuals in Zanzibar. 
+                    </p>
+                    
+                    <p data-translate="security-intro-2">
+                        Our team of highly trained security professionals, equipped with the latest technology, 
+                        offers 24/7 monitoring and rapid response services. We combine physical security personnel 
+                        with advanced technological systems for complete protection.
+                    </p>
+                    
+                    <ul class="service-features">
+                        <li><i class="fas fa-check-circle"></i> <span data-translate="feature-1">24/7 security personnel deployment</span></li>
+                        <li><i class="fas fa-check-circle"></i> <span data-translate="feature-2">Emergency response and rapid deployment</span></li>
+                        <li><i class="fas fa-check-circle"></i> <span data-translate="feature-3">Security risk assessment and analysis</span></li>
+                        <li><i class="fas fa-check-circle"></i> <span data-translate="feature-4">Mobile patrol and monitoring services</span></li>
+                    </ul>
+                    
+                    <div class="service-benefits">
+                        <div class="benefit-item">
+                            <i class="fas fa-user-shield"></i>
+                            <h4 data-translate="benefit-1-title">Trained Professionals</h4>
+                            <p data-translate="benefit-1-desc">Highly trained security personnel with regular assessments</p>
+                        </div>
+                        
+                        <div class="benefit-item">
+                            <i class="fas fa-clock"></i>
+                            <h4 data-translate="benefit-2-title">24/7 Monitoring</h4>
+                            <p data-translate="benefit-2-desc">Round-the-clock surveillance and rapid response teams</p>
+                        </div>
+                        
+                        <div class="benefit-item">
+                            <i class="fas fa-cogs"></i>
+                            <h4 data-translate="benefit-3-title">Advanced Technology</h4>
+                            <p data-translate="benefit-3-desc">Latest security technology and monitoring equipment</p>
+                        </div>
+                        
+                        <div class="benefit-item">
+                            <i class="fas fa-file-contract"></i>
+                            <h4 data-translate="benefit-4-title">Customized Solutions</h4>
+                            <p data-translate="benefit-4-desc">Tailored security plans for specific needs and budgets</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Side: Image Slider -->
+                <div class="slider-container" id="sliderContainer">
+                    <div class="image-slider" id="imageSlider">
+                        <div class="slider-images">
+                            <!-- Slide 1 -->
+                            <img src="./img/security/security-1.png" alt="Security Personnel" class="slider-image active">
+                            <div class="image-overlay">
+                                <div class="image-overlay-content">
+                                    <h3 class="image-title" data-translate="slide-1-title">Professional Security Guards</h3>
+                                    <p class="image-desc" data-translate="slide-1-desc">Trained security personnel providing 24/7 protection</p>
+                                </div>
+                            </div>
+                            
+                            
+                            
+                            <!-- Slide 3 -->
+                            <img src="./img/security/security-2.png" alt="Access Control" class="slider-image">
+                            <div class="image-overlay">
+                                <div class="image-overlay-content">
+                                    <h3 class="image-title" data-translate="slide-3-title">Access Control Systems</h3>
+                                    <p class="image-desc" data-translate="slide-3-desc">Biometric and electronic access management</p>
+                                </div>
+                            </div>
+                            
+                            <!-- Slide 4 -->
+                            <img src="./img/security/security-3.jpg" alt="Mobile Patrol" class="slider-image">
+                            <div class="image-overlay">
+                                <div class="image-overlay-content">
+                                    <h3 class="image-title" data-translate="slide-4-title">Mobile Patrol Services</h3>
+                                    <p class="image-desc" data-translate="slide-4-desc">Regular patrols for comprehensive area coverage</p>
+                                </div>
+                            </div>
+                            
+                            
+                        </div>
+                        
+                        <!-- Navigation Buttons -->
+                        <div class="slider-nav">
+                            <button class="slider-btn prev-btn">
+                                <i class="fas fa-chevron-left"></i>
+                            </button>
+                            <button class="slider-btn next-btn">
+                                <i class="fas fa-chevron-right"></i>
+                            </button>
+                        </div>
+                        
+                        <!-- Slider Dots -->
+                        <div class="slider-dots" id="sliderDots">
+                            <!-- Dots will be generated by JavaScript -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Security Services Section End -->
+
+    <!-- Footer Start -->
+    <div class="container-fluid bg-dark footer mt-5 py-5 wow fadeIn" data-wow-delay="0.1s">
+        <div class="container py-5">
+            <div class="row g-5">
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="text-white mb-4" data-translate="our-office">Our Office</h5>
+                    <p class="mb-2"><i class="fa fa-map-marker-alt me-3"></i><span data-translate="kijangwani-posta">Kijangwani Posta</span>, Zanzibar</p>
+                    <p class="mb-2"><i class="fa fa-phone-alt me-3"></i>+255 713 639 380</p>
+                    <p class="mb-2"><i class="fa fa-envelope me-3"></i>maftah@gmail.com</p>
+                    <div class="d-flex pt-3">
+                        <a class="btn btn-square btn-primary rounded-circle me-2" href=""><i
+                                class="fab fa-twitter"></i></a>
+                        <a class="btn btn-square btn-primary rounded-circle me-2" href=""><i
+                                class="fab fa-facebook-f"></i></a>
+                        <a class="btn btn-square btn-primary rounded-circle me-2" href=""><i
+                                class="fab fa-youtube"></i></a>
+                        <a class="btn btn-square btn-primary rounded-circle me-2" href=""><i
+                                class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="text-white mb-4" data-translate="quick-links">Quick Links</h5>
+                    <a class="btn btn-link" href="" data-translate="about">About Us</a>
+                    <a class="btn btn-link" href="" data-translate="contact">Contact Us</a>
+                    <a class="btn btn-link" href="" data-translate="service">Our Services</a>
+                    <a class="btn btn-link" href="" data-translate="terms-condition">Terms & Condition</a>
+                    <a class="btn btn-link" href="" data-translate="support">Support</a>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="text-white mb-4" data-translate="business-hours">Business Hours</h5>
+                    <p class="mb-1" data-translate="monday-friday">Monday - Friday</p>
+                    <h6 class="text-light">08:30 am - 03:00 pm</h6>
+                    <p class="mb-1" data-translate="saturday">Saturday</p>
+                    <h6 class="text-light">09:00 am - 12:00 pm</h6>
+                    <p class="mb-1" data-translate="sunday">Sunday</p>
+                    <h6 class="text-light" data-translate="closed">Closed</h6>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="text-white mb-4" data-translate="newsletter">Newsletter</h5>
+                    <p data-translate="dream-together">We complete your dream together.</p>
+                    <div class="position-relative w-100">
+                        <input class="form-control bg-transparent w-100 py-3 ps-4 pe-5" type="text"
+                            placeholder="Your email" data-translate="your-email">
+                        <button type="button"
+                            class="btn btn-primary py-2 position-absolute top-0 end-0 mt-2 me-2" data-translate="signup">SignUp</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Footer End -->
+
+    <!-- Copyright Start -->
+    <div class="container-fluid copyright bg-dark py-4">
+        <div class="container text-center">
+            <p class="mb-2">
+                <span data-translate="copyright">Copyright</span> &copy; 
+                <a class="fw-semi-bold" href="#"><span data-translate="company-name-footer">Maftah Zanzibar Limited</span></a>, 
+                <span data-translate="all-rights">All Right Reserved.</span>
+            </p>
+        </div>
+    </div>
+    <!-- Copyright End -->
+
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-lg btn-primary btn-lg-square rounded-circle back-to-top"><i
+            class="bi bi-arrow-up"></i></a>
+
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+    <script src="lib/counterup/counterup.min.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+    
+    <!-- Translation Script -->
+    <script src="./js/security.js"></script>
+    
+    <!-- Custom Script for Image Slider -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Slider elements
+            const sliderImages = document.querySelectorAll('.slider-image');
+            const prevBtn = document.querySelector('.prev-btn');
+            const nextBtn = document.querySelector('.next-btn');
+            const sliderDots = document.getElementById('sliderDots');
+            
+            let currentSlide = 0;
+            let slideInterval;
+            const slideDuration = 5000; // 5 seconds per slide
+            
+            // Create dots
+            sliderImages.forEach((_, index) => {
+                const dot = document.createElement('button');
+                dot.className = `slider-dot ${index === 0 ? 'active' : ''}`;
+                dot.addEventListener('click', () => goToSlide(index));
+                sliderDots.appendChild(dot);
+            });
+            
+            const dots = document.querySelectorAll('.slider-dot');
+            
+            // Function to update slide
+            function updateSlide() {
+                // Remove active class from all images and dots
+                sliderImages.forEach(img => img.classList.remove('active'));
+                dots.forEach(dot => dot.classList.remove('active'));
+                
+                // Add active class to current slide
+                sliderImages[currentSlide].classList.add('active');
+                dots[currentSlide].classList.add('active');
+            }
+            
+            // Function to go to specific slide
+            function goToSlide(index) {
+                currentSlide = index;
+                updateSlide();
+                resetInterval();
+            }
+            
+            // Function to go to next slide
+            function nextSlide() {
+                currentSlide = (currentSlide + 1) % sliderImages.length;
+                updateSlide();
+            }
+            
+            // Function to go to previous slide
+            function prevSlide() {
+                currentSlide = (currentSlide - 1 + sliderImages.length) % sliderImages.length;
+                updateSlide();
+            }
+            
+            // Function to reset autoplay interval
+            function resetInterval() {
+                clearInterval(slideInterval);
+                slideInterval = setInterval(nextSlide, slideDuration);
+            }
+            
+            // Event listeners for navigation buttons
+            prevBtn.addEventListener('click', () => {
+                prevSlide();
+                resetInterval();
+            });
+            
+            nextBtn.addEventListener('click', () => {
+                nextSlide();
+                resetInterval();
+            });
+            
+            // Start autoplay
+            slideInterval = setInterval(nextSlide, slideDuration);
+            
+            // Pause autoplay on hover
+            const imageSlider = document.getElementById('imageSlider');
+            imageSlider.addEventListener('mouseenter', () => {
+                clearInterval(slideInterval);
+            });
+            
+            imageSlider.addEventListener('mouseleave', () => {
+                resetInterval();
+            });
+        });
+    </script>
+
+    <script>
+        function setupLanguageDropdown(toggleId, menuId) {
+    const toggle = document.getElementById(toggleId);
+    const menu = document.getElementById(menuId);
+
+    if (toggle && menu) {
+        toggle.addEventListener("click", () => {
+            menu.classList.toggle("show");
+        });
+    }
+}
+
+setupLanguageDropdown("languageToggle", "languageDropdown"); // desktop
+setupLanguageDropdown("languageToggleMobile", "languageDropdownMobile"); // mobile
+
+    </script>
+    
+</body>
+
+</html>

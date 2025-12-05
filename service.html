@@ -1,0 +1,1191 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Maftah Zanzibar Limited - Services</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="" name="keywords">
+    <meta content="" name="description">
+
+    <!-- Favicon -->
+    <link href="img/logo.png" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600&family=Rubik:wght@500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+    
+    <style>
+        /* Custom styles for language switcher */
+        .language-dropdown {
+            position: relative;
+            display: inline-block;
+        }
+        
+        .language-dropdown-toggle {
+            background: transparent;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            color: white;
+            padding: 5px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .language-dropdown-toggle:hover {
+            background: rgba(255, 255, 255, 0.1);
+        }
+        
+        .language-dropdown-menu {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            background: white;
+            min-width: 150px;
+            border-radius: 5px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+            z-index: 99999;
+            margin-top: 5px;
+        }
+        
+        .language-dropdown-menu.show {
+            display: block;
+        }
+        
+        .language-option {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 10px 15px;
+            cursor: pointer;
+            border-bottom: 1px solid #eee;
+            color: #333;
+        }
+        
+        .language-option:last-child {
+            border-bottom: none;
+        }
+        
+        .language-option:hover {
+            background: #f8f9fa;
+        }
+        
+        .language-option.active {
+            background: #f0f7ff;
+            color: #0d6efd;
+        }
+        
+        .flag-icon {
+            width: 20px;
+            height: 15px;
+            border-radius: 2px;
+            object-fit: cover;
+        }
+        
+        .current-flag {
+            width: 20px;
+            height: 15px;
+            border-radius: 2px;
+            object-fit: cover;
+        }
+        
+        .current-language {
+            font-size: 14px;
+        }
+
+        /* Ensure dropdown is always visible */
+        .language-dropdown {
+            position: relative;
+            z-index: 99999 !important;
+        }
+
+        /* Dropdown menu visible over all navbar items */
+        .language-dropdown-menu {
+            position: absolute;
+            z-index: 999999 !important;
+        }
+
+        /* FIX FOR MOBILE */
+        @media (max-width: 991px) {
+            .language-dropdown-menu {
+                position: fixed;
+                top: 70px;
+                right: 10px;
+                width: 160px;
+                border-radius: 8px;
+            }
+
+            .language-dropdown-toggle {
+                width: 100%;
+                justify-content: flex-start;
+            }
+        }
+
+        /* Services Section Styles */
+        .services-section {
+            padding: 80px 0;
+            background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
+        }
+
+        .services-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .services-header h2 {
+            font-size: 2.8rem;
+            font-weight: 700;
+            color: #054c92;
+            margin-bottom: 15px;
+            position: relative;
+            display: inline-block;
+        }
+
+        .services-header h2::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 4px;
+            background: linear-gradient(to right, #d85730, #ff5722);
+        }
+
+        .services-header p {
+            color: #666;
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 30px auto 0;
+            line-height: 1.6;
+        }
+
+        /* Services Cards Container */
+        .services-cards-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            padding: 20px;
+        }
+
+        /* Service Card Styles */
+        .service-card {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+            transition: all 0.4s ease;
+            position: relative;
+            height: 420px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .service-card:hover {
+            transform: translateY(-15px);
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
+        }
+
+        .service-card-header {
+            height: 180px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .service-card-header img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .service-card:hover .service-card-header img {
+            transform: scale(1.1);
+        }
+
+        .service-card-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(to bottom, rgba(26, 109, 187, 0.8), rgba(13, 77, 138, 0.9));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            transition: opacity 0.4s ease;
+        }
+
+        .service-card:hover .service-card-overlay {
+            opacity: 1;
+        }
+
+        .service-icon {
+            width: 80px;
+            height: 80px;
+            background: rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(10px);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.5rem;
+            color: white;
+            border: 3px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .service-card-body {
+            padding: 30px;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .service-card h3 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #2c3e50;
+            margin-bottom: 15px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+        .service-card h3::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 50px;
+            height: 3px;
+            background: #f07007;
+        }
+
+        .service-card p {
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 20px;
+            font-size: 0.95rem;
+            flex-grow: 1;
+        }
+
+        .service-features {
+            list-style: none;
+            padding: 0;
+            margin: 0 0 20px 0;
+        }
+
+        .service-features li {
+            color: #555;
+            font-size: 0.9rem;
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+        }
+
+        .service-features li i {
+            color: #1a6dbb;
+            margin-right: 10px;
+            font-size: 0.8rem;
+        }
+
+        .service-card-footer {
+            margin-top: auto;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+        }
+
+        .btn-service {
+            display: inline-block;
+            background: #1a6dbb;
+            color: white;
+            padding: 10px 25px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: all 0.3s ease;
+            border: 2px solid #1a6dbb;
+        }
+
+        .btn-service:hover {
+            background: transparent;
+            color: #1a6dbb;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(26, 109, 187, 0.2);
+        }
+
+        /* Card-specific colors */
+        .service-card.insurance {
+            border-top: 5px solid #1a6dbb;
+        }
+
+        .service-card.insurance .service-icon {
+            background: linear-gradient(45deg, #1a6dbb, #0d4d8a);
+        }
+
+        .service-card.debts {
+            border-top: 5px solid #e74c3c;
+        }
+
+        .service-card.debts .service-icon {
+            background: linear-gradient(45deg, #e74c3c, #c0392b);
+        }
+
+        .service-card.land {
+            border-top: 5px solid #27ae60;
+        }
+
+        .service-card.land .service-icon {
+            background: linear-gradient(45deg, #27ae60, #2ecc71);
+        }
+
+        .service-card.security {
+            border-top: 5px solid #f39c12;
+        }
+
+        .service-card.security .service-icon {
+            background: linear-gradient(45deg, #f39c12, #e67e22);
+        }
+
+        .service-card.cleaning {
+            border-top: 5px solid #9b59b6;
+        }
+
+        .service-card.cleaning .service-icon {
+            background: linear-gradient(45deg, #9b59b6, #8e44ad);
+        }
+
+        /* Service Info Section */
+        .service-info-section {
+            padding: 80px 0;
+            background: white;
+        }
+
+        .service-info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-top: 50px;
+        }
+
+        .info-item {
+            text-align: center;
+            padding: 40px 25px;
+            background: #f8f9fa;
+            border-radius: 15px;
+            transition: all 0.3s ease;
+        }
+
+        .info-item:hover {
+            transform: translateY(-10px);
+            background: white;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+        }
+
+        .info-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(45deg, #1a6dbb, #0d4d8a);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 25px;
+            font-size: 2rem;
+            color: white;
+        }
+
+        .info-item h4 {
+            color: #2c3e50;
+            margin-bottom: 15px;
+            font-size: 1.2rem;
+        }
+
+        .info-item p {
+            color: #666;
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 1200px) {
+            .services-cards-container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .services-section {
+                padding: 60px 0;
+            }
+
+            .services-header h2 {
+                font-size: 2.2rem;
+            }
+
+            .services-header p {
+                font-size: 1rem;
+            }
+
+            .services-cards-container {
+                grid-template-columns: 1fr;
+                max-width: 500px;
+                margin: 0 auto;
+            }
+
+            .service-card {
+                height: auto;
+                min-height: 400px;
+            }
+
+            .service-info-section {
+                padding: 60px 0;
+            }
+
+            .service-info-grid {
+                grid-template-columns: 1fr;
+                max-width: 500px;
+                margin: 40px auto 0;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .services-header h2 {
+                font-size: 1.8rem;
+            }
+
+            .service-card-body {
+                padding: 20px;
+            }
+
+            .service-card h3 {
+                font-size: 1.3rem;
+            }
+
+            .info-item {
+                padding: 30px 20px;
+            }
+
+            .info-icon {
+                width: 70px;
+                height: 70px;
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Spinner Start -->
+    <div id="spinner"
+        class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div class="spinner-border text-primary" role="status" style="width: 3rem; height: 3rem;"></div>
+    </div>
+    <!-- Spinner End -->
+
+    <!-- Topbar Start -->
+    <div class="container-fluid bg-dark px-0">
+        <div class="row g-0 d-none d-lg-flex">
+            <div class="col-lg-6 ps-5 text-start">
+                <div class="h-100 d-inline-flex align-items-center text-white">
+                    <!-- Language Switcher Dropdown -->
+                    <div class="language-dropdown me-3">
+                        <button class="language-dropdown-toggle" id="languageToggle">
+                            <img src="https://flagcdn.com/w40/gb.png" alt="English" class="current-flag" id="currentFlag">
+                            <span class="current-language" id="currentLanguage">Eng</span>
+                            <i class="fas fa-chevron-down ms-2" style="font-size: 12px;"></i>
+                        </button>
+                        <div class="language-dropdown-menu" id="languageDropdown">
+                            <div class="language-option active" data-lang="en">
+                                <img src="https://flagcdn.com/w40/gb.png" alt="English" class="flag-icon">
+                                <span>English</span>
+                            </div>
+                            <div class="language-option" data-lang="sw">
+                                <img src="https://flagcdn.com/w40/tz.png" alt="Swahili" class="flag-icon">
+                                <span>Kiswahili</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <a class="btn btn-link text-light" href=""><i class="fab fa-facebook-f"></i></a>
+                    <a class="btn btn-link text-light" href=""><i class="fab fa-twitter"></i></a>
+                    <a class="btn btn-link text-light" href=""><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="col-lg-6 text-end">
+                <div class="h-100 topbar-right d-inline-flex align-items-center text-white py-2 px-5" style="gap: 10px;">
+                    <span class="fs-5 fw-bold me-2"><i class="fa fa-phone-alt me-2"></i></span>
+                    <span class="fs-5 fw-bold">+255 713 639 380</span>
+                    <span>|</span>
+                    <span class="fs-5 fw-bold me-2"><i class="fa fa-map-marker-alt me-3"></i></span>
+                    <span class="fs-5 fw-bold" data-translate="kijangwani-posta">Kijangwani Posta</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Topbar End -->
+
+    <!-- Navbar Start -->
+    <nav class="navbar navbar-expand-lg bg-white navbar-light sticky-top py-0 pe-5">
+        <a href="index.html" class="navbar-brand ps-5 me-0">
+            <h1 class="text-white m-0">Maftah</h1>
+        </a>
+        <button type="button" class="navbar-toggler me-0" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarCollapse">
+            <a href="index.html" class="navbar-logo ps-5 me-0">
+                <img src="img/logo.png" alt="" style="width: 80px; height: 80px;">
+            </a>
+            <div class="navbar-nav ms-auto p-4 p-lg-0">
+
+                 <!-- Language Switcher Dropdown small -->
+                <div class="language-dropdown d-block d-lg-none ms-3">
+    <button class="language-dropdown-toggle" id="languageToggleMobile">
+        <img src="https://flagcdn.com/w40/gb.png" alt="English" class="current-flag" id="currentFlagMobile">
+        <span class="current-language" id="currentLanguageMobile">Eng</span>
+        <i class="fas fa-chevron-down ms-2" style="font-size: 12px;"></i>
+    </button>
+
+    <div class="language-dropdown-menu" id="languageDropdownMobile">
+        <div class="language-option active" data-lang="en">
+            <img src="https://flagcdn.com/w40/gb.png" class="flag-icon">
+            <span>English</span>
+        </div>
+        <div class="language-option" data-lang="sw">
+            <img src="https://flagcdn.com/w40/tz.png" class="flag-icon">
+            <span>Kiswahili</span>
+        </div>
+    </div>
+</div>
+                <a href="index.html" class="nav-item nav-link" data-translate="home">Home</a>
+                <a href="about.html" class="nav-item nav-link" data-translate="about">About</a>
+                <a href="service.html" class="nav-item nav-link active" data-translate="service">Services</a>
+                <div class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" data-translate="company">Company</a>
+                    <div class="dropdown-menu bg-light m-0">
+                        <a href="feature.html" class="dropdown-item" data-translate="feature">Features</a>
+                        <a href="team.html" class="dropdown-item" data-translate="team">Our Team</a>
+                    </div>
+                </div>
+                <a href="contact.html" class="nav-item nav-link" data-translate="contact">Contact</a>
+            </div>
+        </div>
+    </nav>
+    <!-- Navbar End -->
+
+    <!-- Page Header Start -->
+    <div class="container-fluid page-header py-5 mb-5 wow fadeIn" data-wow-delay="0.1s">
+        <div class="container py-5">
+            <h1 class="display-3 text-white animated slideInRight" data-translate="services-title">Our Services</h1>
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb animated slideInRight mb-0">
+                    <li class="breadcrumb-item"><a href="index.html" data-translate="home">Home</a></li>
+                    <li class="breadcrumb-item"><a href="#" data-translate="pages">Company</a></li>
+                    <li class="breadcrumb-item active" aria-current="page" data-translate="services">Services</li>
+                </ol>
+            </nav>
+        </div>
+    </div>
+    <!-- Page Header End -->
+
+    <!-- Services Cards Section -->
+    <section class="services-section">
+        <div class="container">
+            <div class="services-header">
+                <h2 data-translate="premium-services">Our Premium Services</h2>
+                <p data-translate="services-description">We offer comprehensive solutions tailored to meet your specific needs with excellence and professionalism</p>
+            </div>
+
+            <div class="services-cards-container">
+                <!-- Insurance Service Card -->
+                <div class="service-card insurance">
+                    <div class="service-card-header">
+                        <img src="./img//insurance/bima-3.jpg" alt="Insurance Services">
+                        <div class="service-card-overlay">
+                            <div class="service-icon">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="service-card-body">
+                        <h3 data-translate="insurance-title">Insurance Services</h3>
+                        <p data-translate="insurance-desc">Comprehensive insurance solutions for health, vehicles, properties, and businesses with competitive rates and reliable coverage.</p>
+                        
+                        <ul class="service-features">
+                            <li><i class="fas fa-check"></i> <span data-translate="insurance-feature-1">Health & Medical Insurance</span></li>
+                            <li><i class="fas fa-check"></i> <span data-translate="insurance-feature-2">Vehicle & Auto Insurance</span></li>
+                            <li><i class="fas fa-check"></i> <span data-translate="insurance-feature-3">Property & Home Insurance</span></li>
+                            <li><i class="fas fa-check"></i> <span data-translate="insurance-feature-4">Business & Liability Insurance</span></li>
+                        </ul>
+                        
+                        <div class="service-card-footer">
+                            <a href="insurance.html" class="btn-service" data-translate="learn-more">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Debts Services Card -->
+                <div class="service-card debts">
+                    <div class="service-card-header">
+                        <img src="./img/debts/debts-1.jpg" alt="Debts Services">
+                        <div class="service-card-overlay">
+                            <div class="service-icon">
+                                <i class="fas fa-hand-holding-usd"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="service-card-body">
+                        <h3 data-translate="debts-title">Debts Collection</h3>
+                        <p data-translate="debts-desc">Professional debt recovery and financial consultancy services to help you manage and recover outstanding payments efficiently.</p>
+                        
+                        <ul class="service-features">
+                            <li><i class="fas fa-check"></i> <span data-translate="debts-feature-1">Debt Recovery Solutions</span></li>
+                            <li><i class="fas fa-check"></i> <span data-translate="debts-feature-2">Financial Consultancy</span></li>
+                            <li><i class="fas fa-check"></i> <span data-translate="debts-feature-3">Credit Management</span></li>
+                            <li><i class="fas fa-check"></i> <span data-translate="debts-feature-4">Legal Debt Collection</span></li>
+                        </ul>
+                        
+                        <div class="service-card-footer">
+                            <a href="debts.html" class="btn-service" data-translate="learn-more">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Land Selling Card -->
+                <div class="service-card land">
+                    <div class="service-card-header">
+                        <img src="./img/land/land-4.jpeg" alt="Land Selling">
+                        <div class="service-card-overlay">
+                            <div class="service-icon">
+                                <i class="fas fa-map-marked-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="service-card-body">
+                        <h3 data-translate="land-title">Land Selling</h3>
+                        <p data-translate="land-desc">Premium land acquisition and real estate services in prime locations across Zanzibar with secure transactions and legal verification.</p>
+                        
+                        <ul class="service-features">
+                            <li><i class="fas fa-check"></i> <span data-translate="land-feature-1">Residential & Commercial Plots</span></li>
+                            <li><i class="fas fa-check"></i> <span data-translate="land-feature-2">Legal Documentation</span></li>
+                            <li><i class="fas fa-check"></i> <span data-translate="land-feature-3">Property Valuation</span></li>
+                            <li><i class="fas fa-check"></i> <span data-translate="land-feature-4">Investment Opportunities</span></li>
+                        </ul>
+                        
+                        <div class="service-card-footer">
+                            <a href="land.html" class="btn-service" data-translate="learn-more">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Security Services Card -->
+                <div class="service-card security">
+                    <div class="service-card-header">
+                        <img src="./img//security/security-1.png" alt="Security Services">
+                        <div class="service-card-overlay">
+                            <div class="service-icon">
+                                <i class="fas fa-user-shield"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="service-card-body">
+                        <h3 data-translate="security-title">Security Services</h3>
+                        <p data-translate="security-desc">Advanced security solutions including manned guarding, surveillance systems, and risk assessment for comprehensive protection.</p>
+                        
+                        <ul class="service-features">
+                            <li><i class="fas fa-check"></i> <span data-translate="security-feature-1">Manned Security Guards</span></li>
+                            <li><i class="fas fa-check"></i> <span data-translate="security-feature-3">Event Security</span></li>
+                            <li><i class="fas fa-check"></i> <span data-translate="security-feature-4">Risk Assessment</span></li>
+                        </ul>
+                        
+                        <div class="service-card-footer">
+                            <a href="security.html" class="btn-service" data-translate="learn-more">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cleaning Services Card -->
+                <div class="service-card cleaning">
+                    <div class="service-card-header">
+                        <img src="./img/cleaning/clean-2.png" alt="Cleaning Services">
+                        <div class="service-card-overlay">
+                            <div class="service-icon">
+                                <i class="fas fa-broom"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="service-card-body">
+                        <h3 data-translate="cleaning-title">Cleaning Services</h3>
+                        <p data-translate="cleaning-desc">Professional cleaning and maintenance services for residential, commercial, and industrial properties with eco-friendly solutions.</p>
+                        
+                        <ul class="service-features">
+                            <li><i class="fas fa-check"></i> <span data-translate="cleaning-feature-1">Residential Cleaning</span></li>
+                            <li><i class="fas fa-check"></i> <span data-translate="cleaning-feature-2">Commercial Cleaning</span></li>
+                            <li><i class="fas fa-check"></i> <span data-translate="cleaning-feature-3">Industrial Maintenance</span></li>
+                            <li><i class="fas fa-check"></i> <span data-translate="cleaning-feature-4">Post-Construction Cleanup</span></li>
+                        </ul>
+                        
+                        <div class="service-card-footer">
+                            <a href="cleaning.html" class="btn-service" data-translate="learn-more">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Info Section -->
+    <section class="service-info-section">
+        <div class="container">
+            <div class="services-header">
+                <h2 data-translate="why-choose-us">Why Choose Our Services</h2>
+                <p data-translate="value-proposition">We provide exceptional value through our commitment to quality, reliability, and customer satisfaction</p>
+            </div>
+
+            <div class="service-info-grid">
+                <div class="info-item">
+                    <div class="info-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h4 data-translate="certified-professionals">Certified Professionals</h4>
+                    <p data-translate="certified-desc">Our team consists of certified experts with extensive experience in their respective fields.</p>
+                </div>
+
+                <div class="info-item">
+                    <div class="info-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h4 data-translate="support-24-7">24/7 Support</h4>
+                    <p data-translate="support-desc">Round-the-clock customer support and emergency services whenever you need them.</p>
+                </div>
+
+                <div class="info-item">
+                    <div class="info-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h4 data-translate="secure-transactions">Secure Transactions</h4>
+                    <p data-translate="secure-desc">Guaranteed security and confidentiality in all our business transactions and dealings.</p>
+                </div>
+
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Start -->
+    <div class="container-fluid bg-dark footer mt-5 py-5 wow fadeIn" data-wow-delay="0.1s">
+        <div class="container py-5">
+            <div class="row g-5">
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="text-white mb-4" data-translate="our-office">Our Office</h5>
+                    <p class="mb-2"><i class="fa fa-map-marker-alt me-3"></i><span data-translate="kijangwani-posta">Kijangwani Posta</span>, Zanzibar</p>
+                    <p class="mb-2"><i class="fa fa-phone-alt me-3"></i>+255 713 639 380</p>
+                    <p class="mb-2"><i class="fa fa-envelope me-3"></i>maftah@gmail.com</p>
+                    <div class="d-flex pt-3">
+                        <a class="btn btn-square btn-primary rounded-circle me-2" href=""><i
+                                class="fab fa-twitter"></i></a>
+                        <a class="btn btn-square btn-primary rounded-circle me-2" href=""><i
+                                class="fab fa-facebook-f"></i></a>
+                        <a class="btn btn-square btn-primary rounded-circle me-2" href=""><i
+                                class="fab fa-youtube"></i></a>
+                        <a class="btn btn-square btn-primary rounded-circle me-2" href=""><i
+                                class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="text-white mb-4" data-translate="quick-links">Quick Links</h5>
+                    <a class="btn btn-link" href="about.html" data-translate="about">About Us</a>
+                    <a class="btn btn-link" href="contact.html" data-translate="contact">Contact Us</a>
+                    <a class="btn btn-link" href="service.html" data-translate="service">Our Services</a>
+                    <a class="btn btn-link" href="" data-translate="terms-condition">Terms & Condition</a>
+                    <a class="btn btn-link" href="" data-translate="support">Support</a>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="text-white mb-4" data-translate="business-hours">Business Hours</h5>
+                    <p class="mb-1" data-translate="monday-friday">Monday - Friday</p>
+                    <h6 class="text-light">08:30 am - 03:00 pm</h6>
+                    <p class="mb-1" data-translate="saturday">Saturday</p>
+                    <h6 class="text-light">09:00 am - 12:00 pm</h6>
+                    <p class="mb-1" data-translate="sunday">Sunday</p>
+                    <h6 class="text-light" data-translate="closed">Closed</h6>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="text-white mb-4" data-translate="newsletter">Newsletter</h5>
+                    <p data-translate="dream-together">We complete your dream together.</p>
+                    <div class="position-relative w-100">
+                        <input class="form-control bg-transparent w-100 py-3 ps-4 pe-5" type="text"
+                            placeholder="Your email" data-translate="your-email">
+                        <button type="button"
+                            class="btn btn-primary py-2 position-absolute top-0 end-0 mt-2 me-2" data-translate="signup">SignUp</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Footer End -->
+
+    <!-- Copyright Start -->
+    <div class="container-fluid copyright bg-dark py-4">
+        <div class="container text-center">
+            <p class="mb-2">
+                <span data-translate="copyright">Copyright</span> &copy; 
+                <a class="fw-semi-bold" href="#"><span data-translate="company-name-footer">Maftah Zanzibar Limited</span></a>, 
+                <span data-translate="all-rights">All Right Reserved.</span>
+            </p>
+        </div>
+    </div>
+    <!-- Copyright End -->
+
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-lg btn-primary btn-lg-square rounded-circle back-to-top"><i
+            class="bi bi-arrow-up"></i></a>
+
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+    <script src="lib/counterup/counterup.min.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+    
+    <!-- Translation Script -->
+    <script>
+        // Translation dictionaries
+        const translations = {
+            en: {
+                // Navigation
+                "home": "Home",
+                "about": "About",
+                "service": "Services",
+                "company": "Company",
+                "feature": "Features",
+                "team": "Our Team",
+                "contact": "Contact",
+                
+                // Page Header
+                "services-title": "Our Services",
+                "pages": "Company",
+                "services": "Services",
+                
+                // Services Section
+                "premium-services": "Our Premium Services",
+                "services-description": "We offer comprehensive solutions tailored to meet your specific needs with excellence and professionalism",
+                
+                // Insurance Card
+                "insurance-title": "Insurance Services",
+                "insurance-desc": "Comprehensive insurance solutions for health, vehicles, properties, and businesses with competitive rates and reliable coverage.",
+                "insurance-feature-1": "Health & Medical Insurance",
+                "insurance-feature-2": "Vehicle & Auto Insurance",
+                "insurance-feature-3": "Property & Home Insurance",
+                "insurance-feature-4": "Business & Liability Insurance",
+                
+                // Debts Card
+                "debts-title": "Debts Collection",
+                "debts-desc": "Professional debt recovery and financial consultancy services to help you manage and recover outstanding payments efficiently.",
+                "debts-feature-1": "Debt Recovery Solutions",
+                "debts-feature-2": "Financial Consultancy",
+                "debts-feature-3": "Credit Management",
+                "debts-feature-4": "Legal Debt Collection",
+                
+                // Land Card
+                "land-title": "Land Selling",
+                "land-desc": "Premium land acquisition and real estate services in prime locations across Zanzibar with secure transactions and legal verification.",
+                "land-feature-1": "Residential & Commercial Plots",
+                "land-feature-2": "Legal Documentation",
+                "land-feature-3": "Property Valuation",
+                "land-feature-4": "Investment Opportunities",
+                
+                // Security Card
+                "security-title": "Security Services",
+                "security-desc": "Advanced security solutions including manned guarding, surveillance systems, and risk assessment for comprehensive protection.",
+                "security-feature-1": "Manned Security Guards",
+                "security-feature-2": "CCTV Surveillance Systems",
+                "security-feature-3": "Event Security",
+                "security-feature-4": "Risk Assessment",
+                
+                // Cleaning Card
+                "cleaning-title": "Cleaning Services",
+                "cleaning-desc": "Professional cleaning and maintenance services for residential, commercial, and industrial properties with eco-friendly solutions.",
+                "cleaning-feature-1": "Residential Cleaning",
+                "cleaning-feature-2": "Commercial Cleaning",
+                "cleaning-feature-3": "Industrial Maintenance",
+                "cleaning-feature-4": "Post-Construction Cleanup",
+                
+                // Why Choose Us
+                "why-choose-us": "Why Choose Our Services",
+                "value-proposition": "We provide exceptional value through our commitment to quality, reliability, and customer satisfaction",
+                "certified-professionals": "Certified Professionals",
+                "certified-desc": "Our team consists of certified experts with extensive experience in their respective fields.",
+                "support-24-7": "24/7 Support",
+                "support-desc": "Round-the-clock customer support and emergency services whenever you need them.",
+                "secure-transactions": "Secure Transactions",
+                "secure-desc": "Guaranteed security and confidentiality in all our business transactions and dealings.",
+                "trusted-partner": "Trusted Partner",
+                "trusted-desc": "Building long-term relationships based on trust, transparency, and mutual success.",
+                
+                // Common
+                "learn-more": "Learn More",
+                
+                // Footer
+                "our-office": "Our Office",
+                "kijangwani-posta": "Kijangwani Posta",
+                "quick-links": "Quick Links",
+                "business-hours": "Business Hours",
+                "monday-friday": "Monday - Friday",
+                "saturday": "Saturday",
+                "sunday": "Sunday",
+                "closed": "Closed",
+                "newsletter": "Newsletter",
+                "dream-together": "We complete your dream together.",
+                "your-email": "Your email",
+                "signup": "SignUp",
+                "copyright": "Copyright",
+                "company-name-footer": "Maftah Zanzibar Limited",
+                "all-rights": "All Right Reserved.",
+                "terms-condition": "Terms & Condition",
+                "support": "Support"
+            },
+            sw: {
+                // Navigation
+                "home": "Nyumbani",
+                "about": "Kuhusu Sisi",
+                "service": "Huduma",
+                "company": "Kampuni",
+                "feature": "Vipengele",
+                "team": "Timu Yetu",
+                "contact": "Wasiliana",
+                
+                // Page Header
+                "services-title": "Huduma Zetu",
+                "pages": "Kampuni",
+                "services": "Huduma",
+                
+                // Services Section
+                "premium-services": "Huduma Zetu Bora",
+                "services-description": "Tunatoa ufumbuzi kamili uliotengenezwa kukidhi mahitaji yako maalum kwa ubora na utaalamu",
+                
+                // Insurance Card
+                "insurance-title": "Huduma za Bima",
+                "insurance-desc": "Ufumbuzi kamili wa bima kwa afya, magari, mali, na biashara kwa viwango vya ushindani na usalama wa hakika.",
+                "insurance-feature-1": "Bima ya Afya na Matibabu",
+                "insurance-feature-2": "Bima ya Magari na Gari",
+                "insurance-feature-3": "Bima ya Mali na Nyumba",
+                "insurance-feature-4": "Bima ya Biashara na Wajibu",
+                
+                // Debts Card
+                "debts-title": "Ukusanyaji wa Deni",
+                "debts-desc": "Huduma za kitaalamu za ukombozi wa deni na ushauri wa kifedha kukusaidia kudhibiti na kurejesha malipo yasiyolipwa kwa ufanisi.",
+                "debts-feature-1": "Ufumbuzi wa Ukombozi wa Deni",
+                "debts-feature-2": "Ushauri wa Kifedha",
+                "debts-feature-3": "Usimamizi wa Mikopo",
+                "debts-feature-4": "Ukusanyaji wa Deni wa Kisheria",
+                
+                // Land Card
+                "land-title": "Uuzaji wa Ardhi",
+                "land-desc": "Huduma bora za ununuzi wa ardhi na mali isiyohamishika katika maeneo bora Zanzibar kwa shughuli salama na uthibitishaji wa kisheria.",
+                "land-feature-1": "Vipande vya Makazi na Biashara",
+                "land-feature-2": "Nyaraka za Kisheria",
+                "land-feature-3": "Ukadiriaji wa Mali",
+                "land-feature-4": "Fursa za Uwekezaji",
+                
+                // Security Card
+                "security-title": "Huduma za Ulinzi",
+                "security-desc": "Ufumbuzi wa hali ya juu wa usalama ikiwa ni pamoja na walinzi waliosimikwa, mifumo ya ufuatiliaji, na tathmini ya hatari kwa ulinzi kamili.",
+                "security-feature-1": "Walinzi wa Usalama",
+                "security-feature-2": "Mifumo ya Ufuatiliaji wa CCTV",
+                "security-feature-3": "Usalama wa Matukio",
+                "security-feature-4": "Tathmini ya Hatari",
+                
+                // Cleaning Card
+                "cleaning-title": "Huduma za Usafishaji",
+                "cleaning-desc": "Huduma za kitaalamu za usafishaji na matengenezo kwa mali ya makazi, biashara, na viwanda na ufumbuzi wa kiraia.",
+                "cleaning-feature-1": "Usafishaji wa Makazi",
+                "cleaning-feature-2": "Usafishaji wa Biashara",
+                "cleaning-feature-3": "Matengenezo ya Viwanda",
+                "cleaning-feature-4": "Usafishaji Baada ya Ujenzi",
+                
+                // Why Choose Us
+                "why-choose-us": "Kwa Nini Kuchagua Huduma Zetu",
+                "value-proposition": "Tunatoa thamani ya kipekee kupitia juhudi zetu kwa ubora, uaminifu, na kuridhika kwa wateja",
+                "certified-professionals": "Wataalamu Waliosajiliwa",
+                "certified-desc": "Timu yetu ina wataalamu waliosajiliwa wenye uzoefu mkubwa katika nyanja zao husika.",
+                "support-24-7": "Usaidizi wa Masaa 24/7",
+                "support-desc": "Usaidizi wa wateja wa masaa yote na huduma za dharura wakati wowote unahitaji.",
+                "secure-transactions": "Shughuli Salama",
+                "secure-desc": "Hakikisho la usalama na usiri katika shughuli zote za biashara na mazungumzo yetu.",
+                "trusted-partner": "Mshirika Mwaminifu",
+                "trusted-desc": "Kujenga uhusiano wa muda mrefu kulingana na uaminifu, uwazi, na mafanikio ya pande zote.",
+                
+                // Common
+                "learn-more": "Jifunze Zaidi",
+                
+                // Footer
+                "our-office": "Ofisi Yetu",
+                "kijangwani-posta": "Kijangwani Posta",
+                "quick-links": "Viungo vya Haraka",
+                "business-hours": "Saa za Biashara",
+                "monday-friday": "Jumatatu - Ijumaa",
+                "saturday": "Jumamosi",
+                "sunday": "Jumapili",
+                "closed": "Imefungwa",
+                "newsletter": "Barua pepe",
+                "dream-together": "Tunakamilisha ndoto yako pamoja.",
+                "your-email": "Barua pepe yako",
+                "signup": "Jisajili",
+                "copyright": "Haki miliki",
+                "company-name-footer": "Maftah Zanzibar Limited",
+                "all-rights": "Haki zote zimehifadhiwa.",
+                "terms-condition": "Sheria & Masharti",
+                "support": "Usaidizi"
+            }
+        };
+
+        // Language switcher functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const languageToggle = document.getElementById('languageToggle');
+            const languageDropdown = document.getElementById('languageDropdown');
+            const languageOptions = document.querySelectorAll('.language-option');
+            
+            let currentLang = localStorage.getItem('preferredLanguage') || 'en';
+            
+            // Function to translate the page
+            function translatePage(lang) {
+                const elements = document.querySelectorAll('[data-translate]');
+                elements.forEach(element => {
+                    const key = element.getAttribute('data-translate');
+                    if (translations[lang] && translations[lang][key]) {
+                        if (element.tagName === 'INPUT' || element.tagName === 'TEXTAREA') {
+                            element.placeholder = translations[lang][key];
+                        } else if (element.tagName === 'IMG') {
+                            element.alt = translations[lang][key];
+                        } else {
+                            element.textContent = translations[lang][key];
+                        }
+                    }
+                });
+                
+                // Update language switcher
+                if (lang === 'en') {
+                    document.getElementById('currentFlag').src = 'https://flagcdn.com/w40/gb.png';
+                    document.getElementById('currentLanguage').textContent = 'Eng';
+                } else {
+                    document.getElementById('currentFlag').src = 'https://flagcdn.com/w40/tz.png';
+                    document.getElementById('currentLanguage').textContent = 'Swa';
+                }
+                
+                // Update active option in dropdown
+                languageOptions.forEach(option => {
+                    option.classList.remove('active');
+                    if (option.getAttribute('data-lang') === lang) {
+                        option.classList.add('active');
+                    }
+                });
+                
+                // Save preference
+                localStorage.setItem('preferredLanguage', lang);
+                currentLang = lang;
+            }
+            
+            // Initialize translation
+            translatePage(currentLang);
+            
+            if (languageToggle) {
+                languageToggle.addEventListener('click', function(e) {
+                    e.stopPropagation();
+                    languageDropdown.classList.toggle('show');
+                });
+                
+                // Close dropdown when clicking outside
+                document.addEventListener('click', function(e) {
+                    if (!languageToggle.contains(e.target) && !languageDropdown.contains(e.target)) {
+                        languageDropdown.classList.remove('show');
+                    }
+                });
+                
+                // Handle language selection
+                languageOptions.forEach(option => {
+                    option.addEventListener('click', function() {
+                        const lang = this.getAttribute('data-lang');
+                        translatePage(lang);
+                        languageDropdown.classList.remove('show');
+                    });
+                });
+            }
+            
+            // Service cards animation on scroll
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, observerOptions);
+            
+            // Observe service cards
+            document.querySelectorAll('.service-card').forEach(card => {
+                card.style.opacity = '0';
+                card.style.transform = 'translateY(20px)';
+                card.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+                observer.observe(card);
+            });
+            
+            // Observe info items
+            document.querySelectorAll('.info-item').forEach(item => {
+                item.style.opacity = '0';
+                item.style.transform = 'translateY(20px)';
+                item.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+                observer.observe(item);
+            });
+        });
+    </script>
+
+    <script>
+        function setupLanguageDropdown(toggleId, menuId) {
+    const toggle = document.getElementById(toggleId);
+    const menu = document.getElementById(menuId);
+
+    if (toggle && menu) {
+        toggle.addEventListener("click", () => {
+            menu.classList.toggle("show");
+        });
+    }
+}
+
+setupLanguageDropdown("languageToggle", "languageDropdown"); // desktop
+setupLanguageDropdown("languageToggleMobile", "languageDropdownMobile"); // mobile
+
+    </script>
+</body>
+</html>
